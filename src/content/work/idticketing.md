@@ -1,8 +1,8 @@
 ---
 title: ID Ticketing app
 publishDate: 2019-12-01 00:00:00
-img: /assets/stock-2.jpg
-img_alt: Application de vente et de marketing par SMS.
+img: /assets/cover-idticketing.jpg
+img_alt: "Page d'accueil d'IDTicketing, avec les webshops présentés sous forme de cartes"
 description: Générateur de webshop accompagné d'une application web pour promouvoir les produits en solde et les campagnes publicitaires via un marketing par SMS
 tags:
   - Design
@@ -27,6 +27,11 @@ Les articles tagués comme promotionnels se retrouvaient sur le carnet de ticket
 ##### Le site vitrine
 
 Tous les webshops sont présentés sur la home du site vitrine afin de centraliser toutes les boutiques faisant partie du mobile marketing d'IDTicketing sur une seule page. 
+
+<figure>
+<img src="/assets/idticketing-a-propos.jpg" width="1472" height="871" loading="lazy" alt="Page À propos d'IDTicketing, entourée de photos d'événements" />
+<figcaption>La page « À propos » du site vitrine.</figcaption>
+</figure>
 
 #### L'application
 
