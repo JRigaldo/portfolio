@@ -15,11 +15,11 @@ tags:
 <a style="background-color: #7611a6; text-decoration: none; padding: 0.5rem 1rem; color: #ffffff; border-radius: 999rem;" href="https://iceroll-delice.com" target="_blank">iceroll-delice.com</a>
 </div>
 
-### Une platforme web de gestion de devis
+### Une plateforme web de gestion de devis
 
 > Un devis automatique
 
-Conception d'une plateforme web de gestion de devis pour les hévénements, de facturations, de gestion des clients et des plats avec le framework Symfony. Il existe un tableau de bord administrateur avec des permissions étendues pour gérer la validité des devis ainsi que des utilisateurs. J'ai réalisé la partie front-end en utilisant mon propre framework CSS. De plus, j'ai pris en charge la création visuelle et les photographies.
+Conception d'une plateforme web de gestion de devis pour les événements, de facturation, de gestion des clients et des plats avec le framework Symfony. Il existe un tableau de bord administrateur avec des permissions étendues pour gérer la validité des devis ainsi que des utilisateurs. J'ai réalisé la partie front-end en utilisant mon propre framework CSS. De plus, j'ai pris en charge la création visuelle et les photographies.
 
 #### Technologies
 

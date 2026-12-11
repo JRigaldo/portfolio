@@ -17,7 +17,7 @@ tags:
 
 ## IDMobile website
 
-> Conception, intégration dans Symfony from sratch
+> Conception, intégration dans Symfony from scratch
 
 Site de promotion des outils marketing de l'entreprise ID Mobile avec son blog de news et sa page contact. 
 

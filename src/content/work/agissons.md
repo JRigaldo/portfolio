@@ -2,9 +2,9 @@
 title: AG!SSONS web site
 publishDate: 2024-10-02 00:00:00
 img: /assets/stock-4.jpg
-img_alt: AG!SSONS est le site web d'un mouvement citoyens
+img_alt: AG!SSONS est le site web d'un mouvement citoyen
 description: |
-  AG!SSONS conçu sous Laravel 10.0 est le site web d'un mouvement citoyens démocratique qui veut faire face à l'urgence climatique et social.
+  AG!SSONS conçu sous Laravel 10.0 est le site web d'un mouvement citoyen démocratique qui veut faire face à l'urgence climatique et sociale.
 tags:
   - Design
   - Branding
