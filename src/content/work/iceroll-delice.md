@@ -1,27 +1,34 @@
 ---
 title: Iceroll Délice app
-publishDate: 2024-10-05 00:00:00
+publishDate: 2026-11-11 00:00:00
 img: /assets/stock-3.jpg
-img_alt: Iceroll Délice is a unique artisanal ice cream brand.
+img_alt: Iceroll Délice, marque de glaces artisanales.
 description: |
-  Cette application est construite sur Symfony 6.2. Elle gère automatiquement les devis, les clients et les produits. Il existe un système d'administration à la fois pour les administrateurs et pour les clients.
+  D'une plateforme de devis sous Symfony à un site Next.js en quatre langues : je fais évoluer la présence en ligne d'Iceroll Délice depuis 2023.
 tags:
-  - PHP
+  - Next.js
+  - React
   - Symfony
   - Branding
 ---
 
-<div style="display:flex; justify-content: center; margin-top: 1rem; margin-bottom: 3rem;">
-<a style="background-color: #7611a6; text-decoration: none; padding: 0.5rem 1rem; color: #ffffff; border-radius: 999rem;" href="https://iceroll-delice.com" target="_blank">iceroll-delice.com</a>
+<div style="display:flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-top: 1rem; margin-bottom: 3rem;">
+<a style="background-color: #7611a6; text-decoration: none; padding: 0.5rem 1rem; color: #ffffff; border-radius: 999rem;" href="https://iceroll-delice.ch" target="_blank" rel="noopener">iceroll-delice.ch</a>
 </div>
 
-### Une plateforme web de gestion de devis
+### Un site qui évolue avec l'entreprise
 
-> Un devis automatique
+> De la demande de devis à la publication sur Instagram
 
-Conception d'une plateforme web de gestion de devis pour les événements, de facturation, de gestion des clients et des plats avec le framework Symfony. Il existe un tableau de bord administrateur avec des permissions étendues pour gérer la validité des devis ainsi que des utilisateurs. J'ai réalisé la partie front-end en utilisant mon propre framework CSS. De plus, j'ai pris en charge la création visuelle et les photographies.
+J'ai d'abord conçu une plateforme web de gestion de devis pour les événements, avec facturation, gestion des clients et des plats, et un tableau de bord administrateur. J'ai réalisé le front-end avec mon propre framework CSS, ainsi que la création visuelle et les photographies.
+
+#### La nouvelle version
+
+- **Front-end** refait avec Next.js et React, en français, anglais, allemand et italien.
+- **Blog** géré depuis Symfony, avec publication sur Instagram.
+- **Performance** : remplacement des anciens scripts jQuery, images et chargement optimisés.
+- **Référencement** : structure, liens et textes retravaillés, pour Google comme pour les assistants IA.
 
 #### Technologies
 
-Symfony, Composer, Twig, Doctrine, MariaDB, MySQL.
-
+Next.js 16, React 19, TypeScript, Sass, Symfony 7, Doctrine, Twig, MySQL

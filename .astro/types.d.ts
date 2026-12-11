@@ -182,6 +182,13 @@ declare module 'astro:content' {
   collection: "work";
   data: InferEntrySchema<"work">
 } & { render(): Render[".md"] };
+"iceroll-automatisation.md": {
+	id: "iceroll-automatisation.md";
+  slug: "iceroll-automatisation";
+  body: string;
+  collection: "work";
+  data: InferEntrySchema<"work">
+} & { render(): Render[".md"] };
 "iceroll-delice.md": {
 	id: "iceroll-delice.md";
   slug: "iceroll-delice";
@@ -199,6 +206,20 @@ declare module 'astro:content' {
 "idticketing.md": {
 	id: "idticketing.md";
   slug: "idticketing";
+  body: string;
+  collection: "work";
+  data: InferEntrySchema<"work">
+} & { render(): Render[".md"] };
+"mini-paella-delice.md": {
+	id: "mini-paella-delice.md";
+  slug: "mini-paella-delice";
+  body: string;
+  collection: "work";
+  data: InferEntrySchema<"work">
+} & { render(): Render[".md"] };
+"plateforme-multi-boutiques.md": {
+	id: "plateforme-multi-boutiques.md";
+  slug: "plateforme-multi-boutiques";
   body: string;
   collection: "work";
   data: InferEntrySchema<"work">

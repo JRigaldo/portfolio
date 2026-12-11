@@ -2,9 +2,9 @@
 title: IDMobile web site
 publishDate: 2024-02-02 00:00:00
 img: /assets/stock-1.jpg
-img_alt: Marketing website IDMobile
+img_alt: Site marketing d'ID Mobile
 description: |
-  In collaboration with the developer architect, I coded the website for the company I was working for.
+  En collaboration avec l'architecte développeur, j'ai réalisé le site web de l'entreprise pour laquelle je travaillais.
 tags:
   - Design
   - Dev

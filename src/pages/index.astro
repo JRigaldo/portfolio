@@ -7,9 +7,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 // Component Imports
 import CallToAction from '../components/CallToAction.astro';
 import Grid from '../components/Grid.astro';
-import Hero from '../components/Hero.astro';
 import Icon from '../components/Icon.astro';
-import Pill from '../components/Pill.astro';
 import PortfolioPreview from '../components/PortfolioPreview.astro';
 
 // Page section components
@@ -29,23 +27,31 @@ const projects = (await getCollection('work'))
 	<div class="stack gap-20 lg:gap-48">
 		<div class="wrapper stack gap-8 lg:gap-20">
 			<header class="hero">
-				<Hero
-					title="Développeur web"
-					tagline="Développeur PHP Symfony full-stack &#x1F418; Développeur d'interfaces JS avec React &#x269B; Designer d'interfaces utilisateur &#x1F58D;"
-					align="start"
-				>
-					<div class="roles">
-						<Pill><Icon icon="code" size="1.33em" />Développeur</Pill>
-						<Pill><Icon icon="rocket-launch" size="1.33em" /> UX/UI Interfaces</Pill>
-						<Pill><Icon icon="lightbulb-filament" size="1.33em" /> Designer</Pill>
+				<div class="intro">
+					<h1>
+						Je <span class="draw">dessine<i class="handles" aria-hidden="true"></i></span>
+						et&nbsp;je&nbsp;<span class="code">code</span> des applications&nbsp;web.
+					</h1>
+					<p class="pitch">
+						Développeur full-stack Symfony et React, graphiste de formation. Je mène un projet du
+						premier croquis à la mise en ligne.
+					</p>
+					<div class="actions">
+						<CallToAction href="/work/">
+							Voir mes projets
+							<Icon icon="arrow-right" size="1.2em" />
+						</CallToAction>
+						<a class="contact" href="mailto:rigaldo.jeremy@gmail.com">Me contacter</a>
 					</div>
-				</Hero>
+				</div>
 
 				<img
-					alt="Jeremy Rigaldo is loking for a new web developer job"
-					width="480"
-					height="620"
+					class="portrait"
+					alt="Portrait de Jeremy Rigaldo"
+					width="1312"
+					height="1694"
 					src="/assets/portrait.jpg"
+					fetchpriority="high"
 				/>
 			</header>
 
@@ -71,7 +77,7 @@ const projects = (await getCollection('work'))
 
 				<div class="cta">
 					<CallToAction href="/work/">
-						Voir le blog
+						Voir tous les projets
 						<Icon icon="arrow-right" size="1.2em" />
 					</CallToAction>
 				</div>
@@ -84,42 +90,145 @@ const projects = (await getCollection('work'))
 
 <style>
 	.hero {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr);
+		gap: 3rem;
+		padding-top: 1rem;
+	}
+
+	.hero h1 {
+		font-size: clamp(2rem, 10.5vw, 3.5rem);
+		line-height: 1.12;
+		letter-spacing: -0.02em;
+		color: var(--gray-0);
+		text-wrap: balance;
+	}
+
+	/* « dessine » : sélectionné comme un calque dans un logiciel de design. */
+	.draw {
+		position: relative;
+		display: inline-block;
+		padding-inline: 0.1em;
+		margin-inline: -0.02em;
+		white-space: nowrap;
+	}
+
+	.handles {
+		--handle: 0.14em;
+		--fill: linear-gradient(var(--link-color) 0 0);
+
+		position: absolute;
+		inset: 0.02em 0 -0.06em;
+		outline: 2px solid var(--link-color);
+		outline-offset: calc(var(--handle) / -2);
+		background:
+			var(--fill) top left,
+			var(--fill) top right,
+			var(--fill) bottom left,
+			var(--fill) bottom right;
+		background-size: var(--handle) var(--handle);
+		background-repeat: no-repeat;
+		pointer-events: none;
+	}
+
+	/* « code » : suivi du curseur d'un éditeur de texte. */
+	.code {
+		white-space: nowrap;
+	}
+
+	.code::after {
+		content: '';
+		display: inline-block;
+		width: 0.07em;
+		height: 0.86em;
+		margin-inline: 0.06em 0.02em;
+		vertical-align: -0.08em;
+		background: var(--link-color);
+	}
+
+	.pitch {
+		max-width: 34ch;
+		margin-top: 1.5rem;
+		font-size: var(--text-lg);
+		color: var(--gray-200);
+	}
+
+	.actions {
 		display: flex;
-		flex-direction: column;
+		flex-wrap: wrap;
 		align-items: center;
-		gap: 2rem;
+		gap: 1rem 1.75rem;
+		margin-top: 2rem;
 	}
 
-	.roles {
-		display: none;
+	.contact {
+		padding-block: 0.5rem;
+		font-size: var(--text-lg);
+		color: var(--gray-0);
+		text-decoration-color: var(--link-color);
+		text-decoration-thickness: 2px;
+		text-underline-offset: 0.35em;
 	}
 
-	.hero img {
-		aspect-ratio: 5 / 4;
+	.contact:hover {
+		color: var(--link-color);
+	}
+
+	.portrait {
+		width: 100%;
+		aspect-ratio: 1;
 		object-fit: cover;
-		object-position: top;
+		object-position: 50% 45%;
 		border-radius: 1.5rem;
 		box-shadow: var(--shadow-md);
 	}
 
 	@media (min-width: 50em) {
 		.hero {
-			display: grid;
-			grid-template-columns: 6fr 4fr;
+			grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+			align-items: center;
+			gap: 3.5rem;
 			padding-inline: 2.5rem;
-			gap: 3.75rem;
 		}
 
-		.roles {
-			margin-top: 0.5rem;
-			display: flex;
-			gap: 0.5rem;
+		.hero h1 {
+			font-size: clamp(2.75rem, 5.6vw, 5rem);
+			line-height: 1.08;
 		}
 
-		.hero img {
-			aspect-ratio: 3 / 4;
-			border-radius: 4.5rem;
-			object-fit: cover;
+		.pitch {
+			font-size: var(--text-xl);
+			line-height: 1.4;
+		}
+
+		/* Le portrait reste entier à l'écran, même sur un ordinateur portable. */
+		.portrait {
+			aspect-ratio: 4 / 5;
+			max-height: max(22rem, calc(100svh - 14rem));
+			border-radius: 3rem;
+		}
+	}
+
+	@media (prefers-reduced-motion: no-preference) {
+		.handles {
+			animation: select 0.5s 0.25s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+		}
+
+		.code::after {
+			animation: blink 1s 0.8s step-end 4;
+		}
+	}
+
+	@keyframes select {
+		from {
+			right: 100%;
+			bottom: 100%;
+		}
+	}
+
+	@keyframes blink {
+		50% {
+			opacity: 0;
 		}
 	}
 

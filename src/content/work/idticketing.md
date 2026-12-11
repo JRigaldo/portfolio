@@ -2,7 +2,7 @@
 title: ID Ticketing app
 publishDate: 2019-12-01 00:00:00
 img: /assets/stock-2.jpg
-img_alt: Marketing sales application via SMS.
+img_alt: Application de vente et de marketing par SMS.
 description: Générateur de webshop accompagné d'une application web pour promouvoir les produits en solde et les campagnes publicitaires via un marketing par SMS
 tags:
   - Dev
