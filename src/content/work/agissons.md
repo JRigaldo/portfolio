@@ -2,22 +2,20 @@
 title: AG!SSONS web site
 publishDate: 2024-10-02 00:00:00
 img: /assets/stock-4.jpg
-img_alt: AG!SSONS est le site web d'un mouvement citoyen
+img_alt: Logo d'AG!SSONS sur un fond dégradé violet et blanc
 description: |
-  AG!SSONS conçu sous Laravel 10.0 est le site web d'un mouvement citoyen démocratique qui veut faire face à l'urgence climatique et sociale.
+  Design et intégration, sous Laravel 10.0, de l'ancien site web d'AG!SSONS, un mouvement citoyen démocratique qui veut faire face à l'urgence climatique et sociale.
 tags:
   - Design
   - Branding
 ---
 
-<div style="display:flex; justify-content: center; margin-top: 1rem; margin-bottom: 3rem;">
-<a style="background-color: #7611a6; text-decoration: none; padding: 0.5rem 1rem; color: #ffffff; border-radius: 999rem;" href="https://agissons-ch.org" target="_blank">agissons-ch.org</a>
-</div>
-
 ## AG!SSONS ensemble
 > Pour traiter des affaires urgentes écologiques, sociales et démocratiques !
 
-Design et intégration du site Ag!ssons-ch.org. J'ai créé mon propre framework CSS pour la conception visuelle. Il était nécessaire que le site se conforme à l'aspect graphique, lequel incluait des gradients de toutes sortes ainsi qu'une couleur de base représentant l'association citoyenne. J'ai dû concevoir tout le design et l'intégration du front-end du site web.
+Design et intégration du site d'AG!SSONS. Le mouvement a changé de site depuis : cette page présente la version que j'ai réalisée.
+
+J'ai créé mon propre framework CSS pour la conception visuelle. Il était nécessaire que le site se conforme à l'aspect graphique, lequel incluait des gradients de toutes sortes ainsi qu'une couleur de base représentant l'association citoyenne. J'ai dû concevoir tout le design et l'intégration du front-end du site web.
 
 #### Plein d'ambitions
 
