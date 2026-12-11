@@ -1,5 +1,5 @@
 ---
-title: AG!SSONS > Laravel
+title: AG!SSONS web site
 publishDate: 2024-10-02 00:00:00
 img: /assets/stock-4.jpg
 img_alt: AG!SSONS est le site web d'un mouvement citoyens
@@ -17,13 +17,12 @@ tags:
 ## AG!SSONS ensemble
 > Pour traiter des affaires urgentes écologiques, sociales et démocratiques !
 
-La charte graphique ayant déjà été posée, le site devait se conformer à l'aspect graphique comprenant des gradients de toutes sortes et une couleur de base représentant l'association citoyenne.
-Un CMS avait été utilisé lors des débuts du mouvement, j'ai dû conçevoir tous le design et l'intégration du front-end du site web. 
+Design et intégration du site Ag!ssons-ch.org. J'ai créé mon propre framework CSS pour la conception visuelle. Il était nécessaire que le site se conforme à l'aspect graphique, lequel incluait des gradients de toutes sortes ainsi qu'une couleur de base représentant l'association citoyenne. J'ai dû concevoir tout le design et l'intégration du front-end du site web.
 
 #### Plein d'ambitions
 
-À la suite de la crise COVID-19, aimant l'idée de passer à une "nouvelle" démocratie, plus représentative, je me suis engagé dans le mouvement citoyen AG!SSONS pour donner mes compétences de graphiste et développeur web.
+À la suite de la crise COVID-19, aimant l'idée de passer à une "nouvelle" démocratie, plus représentative, je me suis engagé dans le mouvement citoyen AG!SSONS pour donner mes compétences de développeur web et de graphiste.
 
 #### Technologies
 
-Conçu avec Laravel et ViteJS et SCSS
+Laravel, ViteJS, Docker compose

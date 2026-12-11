@@ -4,10 +4,10 @@ publishDate: 2024-10-05 00:00:00
 img: /assets/stock-3.jpg
 img_alt: Iceroll Délice is a unique artisanal ice cream brand.
 description: |
-  This application is built on Symfony 6.2. It manages quotes automatically, clients, products. There is an administration system for administrators as well as for clients.
+  Cette application est construite sur Symfony 6.2. Elle gère automatiquement les devis, les clients et les produits. Il existe un système d'administration à la fois pour les administrateurs et pour les clients.
 tags:
-  - Design
-  - Dev
+  - PHP
+  - Symfony
   - Branding
 ---
 
@@ -15,13 +15,13 @@ tags:
 <a style="background-color: #7611a6; text-decoration: none; padding: 0.5rem 1rem; color: #ffffff; border-radius: 999rem;" href="https://iceroll-delice.com" target="_blank">iceroll-delice.com</a>
 </div>
 
-### What is Iceroll Délice ?
+### Une platforme web de gestion de devis
 
-> A creative concept
+> Un devis automatique
 
-Iceroll Délice is an artisanal ice cream show. It's an innovative ice cream creation concept. Indeed, chefs clad in mock and kitchen aprons are busy creating ice creams using a frozen plate that frosts the ingredients placed on it. The ice creams are made from fresh fruits and cream. When the consumer chooses their flavor, the chef grabs the ingredients to create the ice cream. They place them on the plate and chop them with two spatulas. Then, they add cream, which they mix with the mixture and spread out. The ice cream forms instantly. Using their spatulas, the chef scrapes the surface of the plate to form ice cream rolls, which they place in a container to give to the amazed spectator.
+Conception d'une plateforme web de gestion de devis pour les hévénements, de facturations, de gestion des clients et des plats avec le framework Symfony. Il existe un tableau de bord administrateur avec des permissions étendues pour gérer la validité des devis ainsi que des utilisateurs. J'ai réalisé la partie front-end en utilisant mon propre framework CSS. De plus, j'ai pris en charge la création visuelle et les photographies.
 
-#### PHP engineer specialized in Symfony
+#### Technologies
 
-**Skills :** Mastery of Symfony and related tools such as Composer, Twig, Doctrine, MariaDB, etc.
+Symfony, Composer, Twig, Doctrine, MariaDB, MySQL.
 
