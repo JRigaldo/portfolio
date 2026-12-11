@@ -2,7 +2,7 @@
 title: Mini-Délice et Paella Délice
 publishDate: 2025-01-18 00:00:00
 img: /assets/cover-traiteurs.jpg
-img_alt: Sites des traiteurs Mini-Délice et Paella Délice
+img_alt: Pages d'accueil des sites des traiteurs Mini-Délice et Paella Délice
 description: |
   Deux sites vitrines rapides pour des services de traiteur en Suisse romande, avec demande de devis en ligne.
 tags:

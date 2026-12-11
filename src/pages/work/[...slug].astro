@@ -111,6 +111,28 @@ const { Content } = await entry.render();
 		border: 1px solid var(--gray-800);
 	}
 
+	.content :global(figure) {
+		margin-block: 2.5rem;
+	}
+
+	.content :global(figure img) {
+		width: 100%;
+		height: auto;
+	}
+
+	.content :global(figure.duo) {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 1rem;
+	}
+
+	.content :global(figcaption) {
+		grid-column: 1 / -1;
+		margin-top: 0.5rem;
+		font-size: var(--text-sm);
+		text-align: center;
+	}
+
 	.content :global(blockquote) {
 		font-size: var(--text-lg);
 		font-family: var(--font-brand);

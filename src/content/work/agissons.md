@@ -1,8 +1,8 @@
 ---
 title: AG!SSONS web site
 publishDate: 2024-10-02 00:00:00
-img: /assets/stock-4.jpg
-img_alt: Logo d'AG!SSONS sur un fond dégradé violet et blanc
+img: /assets/cover-agissons.jpg
+img_alt: "Page d'accueil du site d'AG!SSONS, avec l'appel pour les transports publics"
 description: |
   Design et intégration, sous Laravel 10.0, de l'ancien site web d'AG!SSONS, un mouvement citoyen démocratique qui veut faire face à l'urgence climatique et sociale.
 tags:
@@ -18,6 +18,11 @@ Design et intégration du site d'AG!SSONS. Le mouvement a changé de site depuis
 Le CMS utilisé jusque-là, NationBuilder, manquait de souplesse. J'ai redessiné l'interface et développé le front-end sous Laravel, avec une architecture découplée.
 
 J'ai créé mon propre framework CSS pour la conception visuelle. Il était nécessaire que le site se conforme à l'aspect graphique, lequel incluait des gradients de toutes sortes ainsi qu'une couleur de base représentant l'association citoyenne. J'ai dû concevoir tout le design et l'intégration du front-end du site web.
+
+<figure>
+<img src="/assets/agissons-initiatives.jpg" width="1472" height="871" loading="lazy" alt="Page des initiatives d'AG!SSONS : chaque initiative a son propre dégradé de couleur" />
+<figcaption>La page des initiatives : un dégradé de couleur pour chacune.</figcaption>
+</figure>
 
 #### Plein d'ambitions
 

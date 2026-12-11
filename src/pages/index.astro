@@ -22,7 +22,7 @@ const projects = [...work]
 	.slice(0, 4);
 
 // Projets mis en avant pour leur design, dans cet ordre
-const designProjects = ['idticketing', 'agissons', 'idmobile'].flatMap((slug) =>
+const designProjects = ['agissons', 'idticketing', 'idmobile'].flatMap((slug) =>
 	work.filter((project) => project.slug === slug)
 );
 

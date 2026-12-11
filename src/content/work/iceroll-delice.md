@@ -1,8 +1,8 @@
 ---
 title: Iceroll Délice app
 publishDate: 2026-11-11 00:00:00
-img: /assets/stock-3.jpg
-img_alt: Iceroll Délice, marque de glaces artisanales.
+img: /assets/cover-iceroll.jpg
+img_alt: "Page d'accueil du site d'Iceroll Délice, avec un pot de glaces roulées aux fraises"
 description: |
   D'une plateforme de devis sous Symfony à un site Next.js en quatre langues : je fais évoluer la présence en ligne d'Iceroll Délice depuis 2023.
 tags:
@@ -22,6 +22,12 @@ tags:
 > De la demande de devis à la publication sur Instagram
 
 J'ai d'abord conçu une plateforme web de gestion de devis pour les événements, avec facturation, gestion des clients et des plats, et un tableau de bord administrateur. J'ai réalisé le front-end avec mon propre framework CSS, ainsi que la création visuelle et les photographies.
+
+<figure class="duo">
+<img src="/assets/iceroll-affiche-banane.jpg" width="800" height="800" loading="lazy" alt="Visuel Iceroll Délice : morceaux de banane et de chocolat tombant dans un pot de glaces roulées" />
+<img src="/assets/iceroll-affiche-fraise.jpg" width="800" height="800" loading="lazy" alt="Visuel Iceroll Délice : fraises tombant dans un pot de glaces roulées" />
+<figcaption>Deux visuels créés pour Instagram.</figcaption>
+</figure>
 
 #### La nouvelle version
 
