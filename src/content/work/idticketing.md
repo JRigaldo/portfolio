@@ -5,6 +5,7 @@ img: /assets/stock-2.jpg
 img_alt: Application de vente et de marketing par SMS.
 description: Générateur de webshop accompagné d'une application web pour promouvoir les produits en solde et les campagnes publicitaires via un marketing par SMS
 tags:
+  - Design
   - Dev
   - Branding
   - Backend

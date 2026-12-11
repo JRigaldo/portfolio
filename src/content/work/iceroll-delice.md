@@ -6,6 +6,7 @@ img_alt: Iceroll Délice, marque de glaces artisanales.
 description: |
   D'une plateforme de devis sous Symfony à un site Next.js en quatre langues : je fais évoluer la présence en ligne d'Iceroll Délice depuis 2023.
 tags:
+  - Design
   - Next.js
   - React
   - Symfony

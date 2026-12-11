@@ -13,7 +13,9 @@ tags:
 ## AG!SSONS ensemble
 > Pour traiter des affaires urgentes écologiques, sociales et démocratiques !
 
-Design et intégration du site d'AG!SSONS. Le mouvement a changé de site depuis : cette page présente la version que j'ai réalisée.
+Design et intégration du site d'AG!SSONS. Le mouvement a changé de site depuis : cette page présente la version que j'ai réalisée en 2023.
+
+Le CMS utilisé jusque-là, NationBuilder, manquait de souplesse. J'ai redessiné l'interface et développé le front-end sous Laravel, avec une architecture découplée.
 
 J'ai créé mon propre framework CSS pour la conception visuelle. Il était nécessaire que le site se conforme à l'aspect graphique, lequel incluait des gradients de toutes sortes ainsi qu'une couleur de base représentant l'association citoyenne. J'ai dû concevoir tout le design et l'intégration du front-end du site web.
 
@@ -23,4 +25,4 @@ J'ai créé mon propre framework CSS pour la conception visuelle. Il était néc
 
 #### Technologies
 
-Laravel, ViteJS, Docker compose
+Laravel, Tailwind CSS, Sass, ViteJS, Docker Compose

@@ -3,9 +3,64 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 import ContactCTA from '../components/ContactCTA.astro';
 import Hero from '../components/Hero.astro';
+
+const experiences = [
+	{
+		period: 'Nov. 2023 – 2025',
+		role: 'Développeur full-stack, freelance',
+		company: 'Iceroll Délice',
+		text: "Application web sur mesure pour un traiteur événementiel : devis, facturation, événements, clients et produits, avec référencement et campagnes publicitaires.",
+		tech: 'Symfony, API Platform, MariaDB, jQuery, Sass, Docker',
+		href: '/work/iceroll-delice/',
+	},
+	{
+		period: 'Févr. – nov. 2023',
+		role: 'Développeur front-end',
+		company: 'AG!SSONS',
+		text: "Refonte de l'interface et développement front-end du site sous Laravel, pour remplacer un CMS devenu trop rigide.",
+		tech: 'Laravel, Tailwind CSS, Sass, Docker',
+		href: '/work/agissons/',
+	},
+	{
+		period: 'Févr. 2019 – févr. 2023',
+		role: 'Développeur web front-end',
+		company: 'ID Mobile SA',
+		text: "Design et intégration d'applications web, dont IDTicketing et son générateur de webshops. Formation d'un apprenti et encadrement de stagiaires.",
+		tech: 'Symfony, React, Redux, jQuery, GSAP, MySQL',
+		href: '/work/idticketing/',
+	},
+	{
+		period: 'Mars – juin 2018',
+		role: 'Développeur web front-end',
+		company: '5D Multimédia',
+		text: "Application de cohérence cardiaque, pour le bien-être et la gestion du stress.",
+		tech: 'jQuery, React, Sass, WordPress',
+	},
+	{
+		period: 'Août 2016 – juil. 2017',
+		role: 'Développeur web front-end',
+		company: 'Platform5 R&D',
+		text: "Applications web innovantes, dont un outil d'orientation en 3D pour la banque Pictet, à partir de maquettes numériques de bâtiments (BIM).",
+		tech: 'Aurelia, Three.js, Node.js, Webpack, Sass',
+	},
+	{
+		period: 'Mars – août 2016',
+		role: 'Développeur web front-end',
+		company: '5D Multimédia',
+		text: 'Design et développement de thèmes WordPress et de sites PHP.',
+		tech: 'WordPress, PHP, Sass',
+	},
+	{
+		period: 'Oct. 2014 – avr. 2015',
+		role: 'Développeur front-end junior et graphiste',
+		company: 'Antiquités Rigaldo et Fils SA',
+		text: "Design et intégration du site de l'entreprise.",
+		tech: 'WordPress, WooCommerce, suite Adobe',
+	},
+];
 ---
 
-<BaseLayout title="Qui suis-je ? | Jeremy Rigaldo" description="Parcours et compétences de Jeremy Rigaldo, développeur web et designer d'interfaces : PHP, Symfony, JavaScript, React.">
+<BaseLayout title="Qui suis-je ? | Jeremy Rigaldo" description="Parcours et compétences de Jeremy Rigaldo, designer UX/UI, graphiste diplômé et développeur web : Symfony, JavaScript, React.">
 	<div class="stack gap-20">
 		<main class="wrapper about">
 			<Hero
@@ -20,6 +75,13 @@ import Hero from '../components/Hero.astro';
 				/>
 			</Hero>
 			<section>
+				<h2 class="section-title">Design</h2>
+				<div class="content">
+					<p>Je suis graphiste de formation, et le design est au cœur de mon travail : <strong>UX/UI</strong>, <strong>prototypes</strong>, <strong>identité visuelle</strong> et <strong>supports imprimés</strong>, avec la <strong>suite Adobe</strong>.</p>
+					<p>J'intègre ensuite mes maquettes moi-même, dans <strong>Symfony</strong>, <strong>React</strong> ou <strong>Astro</strong>. Le résultat reste fidèle au dessin de départ.</p>
+				</div>
+			</section>
+			<section>
 				<h2 class="section-title">Avancé</h2>
 				<div class="content">
 					<p><strong>HTML5</strong>, <strong>CSS</strong> (SASS, Tailwind), <strong>GIT</strong>, <strong>PHP</strong> (Symfony), <strong>ORM</strong> (Doctrine), <strong>MySQL</strong> (MariaDB), <strong>Javascript</strong> (JQuery), <strong>Webpack</strong></p>
@@ -32,12 +94,6 @@ import Hero from '../components/Hero.astro';
 				</div>
 			</section>
 			<section>
-				<h2 class="section-title">Hautes compétences</h2>
-				<div class="content">
-					<p>Conception de <strong>design UX/UI</strong> et son <strong>intégration d'interfaces</strong> dans des frameworks comme <strong>Symfony</strong> ou <strong>React</strong></p>
-				</div>
-			</section>
-			<section>
 				<h2 class="section-title">En ce moment</h2>
 				<div class="content">
 					<p>Je développe une <a href="/work/plateforme-multi-boutiques/">plateforme multi-boutiques</a> complète : API <strong>Symfony</strong> et <strong>API Platform</strong>, back-office <strong>React</strong>, site <strong>Astro</strong> et application mobile <strong>React Native</strong>.</p>
@@ -46,10 +102,42 @@ import Hero from '../components/Hero.astro';
 				</div>
 			</section>
 			<section>
+				<h2 class="section-title">Parcours</h2>
+				<ol class="content timeline" role="list">
+					{
+						experiences.map(({ period, role, company, text, tech, href }) => (
+							<li>
+								<p class="period">{period}</p>
+								<h3>
+									{role}, {href ? <a href={href}>{company}</a> : company}
+								</h3>
+								<p>{text}</p>
+								<p class="tech">{tech}</p>
+							</li>
+						))
+					}
+				</ol>
+			</section>
+			<section>
+				<h2 class="section-title">Formation</h2>
+				<ol class="content timeline" role="list">
+					<li>
+						<p class="period">2010 – 2014</p>
+						<h3>CFC de graphiste, ERACOM</h3>
+						<p>École romande d'arts et communication, à Lausanne. Design et communication visuelle.</p>
+					</li>
+					<li>
+						<p class="period">2004 – 2008</p>
+						<h3>Diplôme de culture générale, Gymnase de la Cité</h3>
+						<p>Arts visuels, à Lausanne.</p>
+					</li>
+				</ol>
+			</section>
+			<section>
 				<h2 class="section-title">Background</h2>
 				<div class="content">
 					<p>Avec l'idée de base de Tim Berners-Lee qui était de démocratiser le web, j'ai toujours voulu créer de grandes applications pour rendre la toile plus accessible et agréable dans son utilisation.</p>
-					<p>Animé par une forte envie de rejoindre ceux qui créent les technologies web de demain, à l'image de mes mentors chez Plateform 5, j'ai constamment progressé en autodidacte dans cette direction.</p>
+					<p>Animé par une forte envie de rejoindre ceux qui créent les technologies web de demain, à l'image de mes mentors chez Platform5, j'ai constamment progressé en autodidacte dans cette direction.</p>
 				</div>
 			</section>
 			<!--section>
@@ -57,12 +145,6 @@ import Hero from '../components/Hero.astro';
 				<div class="content">
 					<p><strong>Grafikart.fr</strong> (Apprendre et maîtriser MYSQL, Symfony 4 par l'exemple, Apprendre PHP), <strong>udemy.com</strong> (React For The Last Of Us, React + Redux pour débutant, React V16 + Redux avancé, NodeJS + MongoDB (NoSQL) + Express serveur pour
 						débutant), <strong>codcademy.com</strong> (Course completed Leard Javascript)</p>
-				</div>
-			</section-->
-			<!--section>
-				<h2 class="section-title">Education</h2>
-				<div class="content">
-					<p>High School Diploma, Sergent Army School, CFC Graphic Designer</p>
 				</div>
 			</section-->
 		</main>
@@ -99,6 +181,36 @@ import Hero from '../components/Hero.astro';
 
 	.content {
 		grid-column: 2 / 4;
+	}
+
+	.timeline {
+		display: flex;
+		flex-direction: column;
+		gap: 2rem;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	.timeline li {
+		display: flex;
+		flex-direction: column;
+		gap: 0.25rem;
+	}
+
+	.timeline h3 {
+		font-size: var(--text-lg);
+		color: var(--gray-0);
+	}
+
+	.period {
+		font-size: var(--text-sm);
+		color: var(--gray-300);
+	}
+
+	.tech {
+		font-size: var(--text-sm);
+		color: var(--link-color);
 	}
 
 	.content :global(a) {
