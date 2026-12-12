@@ -2,14 +2,25 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 
 import ContactCTA from '../components/ContactCTA.astro';
-import Hero from '../components/Hero.astro';
 
 const experiences = [
 	{
 		period: 'Poste actuel',
+		role: 'Développeur R&D, automatisation par IA',
+		company: 'Protocol SA',
+		text: "Applications basées sur des LLM qui automatisent des processus métier sans que l'utilisateur ait à écrire de prompt : on montre le processus, l'outil en tire l'automatisation, puis un humain la valide.",
+		tech: 'Python, FastAPI, LangGraph, LLM locaux, Flutter, PostgreSQL',
+		projects: [
+			{ href: '/work/ia-locale-comptabilite/', title: 'Automatisation comptable par IA locale' },
+			{ href: '/work/assistant-documentaire-ia/', title: 'Assistant documentaire IA' },
+			{ href: '/work/identite-et-acces/', title: 'Identité et coffre d\'accès' },
+		],
+	},
+	{
+		period: 'Auparavant',
 		role: 'Analyste développeur ELO',
 		company: 'Protocol SA',
-		text: "Workflows et scripts pour la gestion documentaire ELO et sa solution Protopack, modules Odoo pour le helpdesk, et développement du site de l'entreprise.",
+		text: "Déploiement chez les clients des modules de Protocol intégrés à la gestion documentaire ELO, workflows et scripts, modules Odoo pour le helpdesk et site de l'entreprise.",
 		tech: 'ELO, ELO Automation Services, Odoo 18, Python, Next.js, WordPress',
 		projects: [
 			{ href: '/work/elo-gestion-documentaire/', title: 'Workflows ELO et Protopack' },
@@ -75,17 +86,39 @@ const experiences = [
 <BaseLayout title="Qui suis-je ? | Jeremy Rigaldo" description="Parcours et compétences de Jeremy Rigaldo, designer UX/UI, graphiste diplômé et développeur web : Symfony, JavaScript, React.">
 	<div class="stack gap-20">
 		<main class="wrapper about">
-			<Hero
-				title="Qui suis-je ?"
-				tagline="Un jedi du web venu collaborer avec les développeurs dans le but de façonner l'avenir du web 3"
-			>
-				<img
-					width="1553"
-					height="873"
-					src="/assets/at-work.jpg"
-					alt="Illustration de Jérémy Rigaldo en jedi du web, au clavier"
-				/>
-			</Hero>
+			<header class="intro">
+				<div class="intro-text">
+					<p class="kicker">Qui suis-je ?</p>
+					<h1>Designer d'abord, <span>développeur ensuite.</span></h1>
+					<p class="lead">
+						J'ai appris le graphisme à l'ERACOM, puis le code sur le terrain. Depuis 2014, je dessine des
+						interfaces et je les développe moi-même, du premier croquis à la mise en ligne.
+					</p>
+					<p class="lead">
+						Aujourd'hui en R&D chez Protocol SA, je développe des applications d'IA qui automatisent des
+						processus métier, sans que personne ait à écrire de prompt.
+					</p>
+					<div class="links">
+						<a class="primary" href="mailto:rigaldo.jeremy@gmail.com">Me contacter</a>
+						<a href="/work/">Voir mes projets</a>
+					</div>
+				</div>
+				<figure class="visual">
+					<img
+						width="1553"
+						height="873"
+						src="/assets/at-work.jpg"
+						alt="Illustration de Jeremy Rigaldo en jedi du web, au clavier"
+						fetchpriority="high"
+					/>
+					<figcaption>Moi, en jedi du web</figcaption>
+				</figure>
+				<ul class="numbers" role="list">
+					<li><strong>12 ans</strong><span>de métier</span></li>
+					<li><strong>7</strong><span>entreprises</span></li>
+					<li><strong>2 métiers</strong><span>graphisme et code</span></li>
+				</ul>
+			</header>
 			<section>
 				<h2 class="section-title">Design</h2>
 				<div class="content">
@@ -108,9 +141,10 @@ const experiences = [
 			<section>
 				<h2 class="section-title">En ce moment</h2>
 				<div class="content">
-					<p>Je développe une <a href="/work/plateforme-multi-boutiques/">plateforme multi-boutiques</a> complète : API <strong>Symfony</strong> et <strong>API Platform</strong>, back-office <strong>React</strong>, site <strong>Astro</strong> et application mobile <strong>React Native</strong>.</p>
-					<p>J'automatise aussi la gestion d'<a href="/work/iceroll-automatisation/">Iceroll Délice</a> avec <strong>Odoo</strong>, <strong>n8n</strong> et des assistants <strong>IA</strong>.</p>
-					<p>Je déploie mes projets sur VPS avec <strong>Docker</strong>, <strong>Traefik</strong> et <strong>Dokploy</strong>, et je travaille au quotidien avec <strong>Claude Code</strong> comme assistant de développement.</p>
+					<p>En R&D chez Protocol SA, je construis un <strong>système d'automatisation des processus métier</strong> pour les PME, qui tourne entièrement chez le client. Pas de prompt à écrire : il observe un processus, le transforme en <a href="/work/ia-locale-comptabilite/">pipeline d'IA</a> et l'exécute seulement après validation humaine.</p>
+					<p>Il réunit huit applications : le moteur d'exécution, le designer de pipelines, la capture d'écran et la capture vocale des processus, un <a href="/work/assistant-documentaire-ia/">assistant documentaire</a>, une GED en <strong>Django</strong>, un <a href="/work/identite-et-acces/">service d'authentification et un coffre d'accès</a>. Le tout en <strong>Python</strong>, <strong>FastAPI</strong>, <strong>Flutter</strong> et avec des modèles d'IA locaux.</p>
+					<p>En parallèle, je développe une <a href="/work/plateforme-multi-boutiques/">plateforme multi-boutiques</a> : API <strong>Symfony</strong> et <strong>API Platform</strong>, back-office <strong>React</strong>, site <strong>Astro</strong> et application mobile <strong>React Native</strong>.</p>
+					<p>Une grande partie de ce code est écrite avec <strong>Claude Code</strong>, que je pilote au quotidien. Je déploie sur VPS avec <strong>Docker</strong>, <strong>Traefik</strong> et <strong>Dokploy</strong>.</p>
 				</div>
 			</section>
 			<section>
@@ -179,10 +213,188 @@ const experiences = [
 		gap: 3.5rem;
 	}
 
-	img {
-		margin-top: 1.5rem;
+	.intro {
+		grid-column: 1 / -1;
+		position: relative;
+		display: grid;
+		gap: 2.5rem;
+		padding-top: 1rem;
+	}
+
+	.intro::before {
+		content: '';
+		position: absolute;
+		inset: -3rem -50vw -2rem;
+		z-index: -1;
+		background: radial-gradient(circle, var(--gray-700) 1px, transparent 1.5px) 0 0 / 22px 22px;
+		mask-image: radial-gradient(ellipse 60% 70% at 70% 40%, #000 20%, transparent 75%);
+		opacity: 0.5;
+		pointer-events: none;
+	}
+
+	.kicker {
+		margin-bottom: 1rem;
+		font: 600 var(--text-sm) / 1.4 var(--font-body);
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: var(--link-color);
+	}
+
+	.intro h1 {
+		font-size: clamp(2.3rem, 10vw, 3.5rem);
+		line-height: 1.04;
+		letter-spacing: -0.035em;
+		color: var(--gray-0);
+		text-wrap: balance;
+	}
+
+	.intro h1 span {
+		background: linear-gradient(90deg, #d27cff, #9d3ee0);
+		-webkit-background-clip: text;
+		background-clip: text;
+		color: transparent;
+	}
+
+	.lead {
+		max-width: 42ch;
+		margin-top: 1.25rem;
+		font-size: var(--text-lg);
+		line-height: 1.55;
+		color: var(--gray-200);
+	}
+
+	.links {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75rem;
+		margin-top: 2rem;
+	}
+
+	.links a {
+		padding: 0.7rem 1.25rem;
+		border: 1px solid var(--gray-700);
+		border-radius: 999rem;
+		color: var(--gray-0);
+		font-weight: 600;
+		text-decoration: none;
+		transition: border-color var(--theme-transition), background var(--theme-transition);
+	}
+
+	.links a:hover {
+		border-color: var(--link-color);
+	}
+
+	.links .primary {
+		border-color: transparent;
+		background: linear-gradient(90deg, #a63ee6, #6a12a0);
+		color: #fff;
+	}
+
+	.visual {
+		position: relative;
+		margin: 0;
+		width: 100%;
+		max-width: 32rem;
+	}
+
+	.visual img {
+		display: block;
+		width: 100%;
+		aspect-ratio: 4 / 3;
+		object-fit: cover;
+		object-position: 65% 50%;
 		border-radius: 1.5rem;
-		box-shadow: var(--shadow-md);
+		outline: 1.5px solid var(--link-color);
+		outline-offset: 6px;
+		box-shadow: var(--shadow-lg);
+	}
+
+	.visual figcaption {
+		position: absolute;
+		left: 1rem;
+		bottom: 1rem;
+		padding: 0.4rem 0.75rem;
+		border-radius: 0.5rem;
+		background: hsla(260, 60%, 8%, 0.82);
+		backdrop-filter: blur(8px);
+		color: #e9e1f5;
+		font: 500 0.78rem / 1.3 ui-monospace, 'SF Mono', Menlo, monospace;
+	}
+
+	.numbers {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, auto));
+		justify-content: start;
+		gap: 1.5rem;
+		margin: 0;
+		padding: 1.25rem 0 0;
+		border-top: 1px solid var(--gray-800);
+		list-style: none;
+	}
+
+	.numbers li {
+		display: grid;
+		gap: 0.15rem;
+	}
+
+	.numbers strong {
+		font: 600 var(--text-xl) / 1.15 var(--font-brand);
+		color: var(--gray-0);
+	}
+
+	.numbers span {
+		font-size: var(--text-sm);
+		color: var(--gray-400);
+	}
+
+	@media (min-width: 60em) {
+		.intro {
+			grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+			grid-template-areas: 'text visual' 'numbers numbers';
+			align-items: center;
+			column-gap: 4rem;
+			row-gap: 3.5rem;
+			padding-inline: 2.5rem;
+		}
+
+		.intro-text { grid-area: text; }
+		.visual { grid-area: visual; }
+		.numbers { grid-area: numbers; gap: 4rem; }
+
+		.intro h1 {
+			font-size: clamp(3rem, 5.4vw, 4.75rem);
+		}
+
+		.lead {
+			font-size: var(--text-xl);
+			line-height: 1.5;
+		}
+
+		.visual img {
+			aspect-ratio: 5 / 6;
+		}
+	}
+
+	@media (prefers-reduced-motion: no-preference) {
+		.intro-text > *,
+		.visual,
+		.numbers {
+			animation: rise 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+		}
+
+		.intro-text > :nth-child(2) { animation-delay: 0.08s; }
+		.intro-text > :nth-child(3) { animation-delay: 0.16s; }
+		.intro-text > :nth-child(4) { animation-delay: 0.24s; }
+		.intro-text > :nth-child(5) { animation-delay: 0.32s; }
+		.visual { animation-delay: 0.2s; }
+		.numbers { animation-delay: 0.4s; }
+	}
+
+	@keyframes rise {
+		from {
+			opacity: 0;
+			transform: translateY(1.25rem);
+		}
 	}
 
 	section {
@@ -249,9 +461,6 @@ const experiences = [
 			grid-template-columns: 1fr 60% 1fr;
 		}
 
-		.about > :global(:first-child) {
-			grid-column-start: 2;
-		}
 
 		section {
 			display: contents;
