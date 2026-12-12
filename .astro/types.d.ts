@@ -189,6 +189,13 @@ declare module 'astro:content' {
   collection: "work";
   data: InferEntrySchema<"work">
 } & { render(): Render[".md"] };
+"elo-gestion-documentaire.md": {
+	id: "elo-gestion-documentaire.md";
+  slug: "elo-gestion-documentaire";
+  body: string;
+  collection: "work";
+  data: InferEntrySchema<"work">
+} & { render(): Render[".md"] };
 "helpdesk-odoo.md": {
 	id: "helpdesk-odoo.md";
   slug: "helpdesk-odoo";
@@ -255,6 +262,13 @@ declare module 'astro:content' {
 "plateforme-multi-boutiques.md": {
 	id: "plateforme-multi-boutiques.md";
   slug: "plateforme-multi-boutiques";
+  body: string;
+  collection: "work";
+  data: InferEntrySchema<"work">
+} & { render(): Render[".md"] };
+"site-protocol.md": {
+	id: "site-protocol.md";
+  slug: "site-protocol";
   body: string;
   collection: "work";
   data: InferEntrySchema<"work">

@@ -6,6 +6,18 @@ import Hero from '../components/Hero.astro';
 
 const experiences = [
 	{
+		period: 'Poste actuel',
+		role: 'Analyste développeur ELO',
+		company: 'Protocol SA',
+		text: "Workflows et scripts pour la gestion documentaire ELO et sa solution Protopack, modules Odoo pour le helpdesk, et développement du site de l'entreprise.",
+		tech: 'ELO, ELO Automation Services, Odoo 18, Python, Next.js, WordPress',
+		projects: [
+			{ href: '/work/elo-gestion-documentaire/', title: 'Workflows ELO et Protopack' },
+			{ href: '/work/helpdesk-odoo/', title: 'Helpdesk sur mesure avec Odoo' },
+			{ href: '/work/site-protocol/', title: 'Site web de Protocol SA' },
+		],
+	},
+	{
 		period: 'Nov. 2023 – sept. 2025',
 		role: 'Designer UX/UI et développeur full-stack, freelance',
 		company: 'Iceroll Délice',
@@ -105,7 +117,7 @@ const experiences = [
 				<h2 class="section-title">Parcours</h2>
 				<ol class="content timeline" role="list">
 					{
-						experiences.map(({ period, role, company, text, tech, href }) => (
+						experiences.map(({ period, role, company, text, tech, href, projects }) => (
 							<li>
 								<p class="period">{period}</p>
 								<h3>
@@ -113,6 +125,13 @@ const experiences = [
 								</h3>
 								<p>{text}</p>
 								<p class="tech">{tech}</p>
+								{projects && (
+									<ul>
+										{projects.map(({ href, title }) => (
+											<li><a href={href}>{title}</a></li>
+										))}
+									</ul>
+								)}
 							</li>
 						))
 					}
@@ -192,7 +211,7 @@ const experiences = [
 		list-style: none;
 	}
 
-	.timeline li {
+	.timeline > li {
 		display: flex;
 		flex-direction: column;
 		gap: 0.25rem;
