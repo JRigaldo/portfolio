@@ -35,13 +35,14 @@ const designProjects = ['agissons', 'idticketing', 'idmobile'].flatMap((slug) =>
 		<div class="wrapper stack gap-8 lg:gap-20">
 			<header class="hero">
 				<div class="intro">
+					<p class="kicker">Jeremy Rigaldo · Designer UX/UI et développeur full-stack</p>
 					<h1>
 						Je <span class="draw">dessine<i class="handles" aria-hidden="true"></i></span>
 						et&nbsp;je&nbsp;<span class="code">code</span> des applications&nbsp;web.
 					</h1>
 					<p class="pitch">
-						Designer UX/UI et graphiste diplômé, je suis aussi développeur full-stack Symfony et
-						React. L'interface que je dessine est celle que je livre.
+						Graphiste de formation, développeur Symfony et React. L'interface que je dessine
+						est celle que je livre.
 					</p>
 					<div class="actions">
 						<CallToAction href="/work/">
@@ -50,16 +51,38 @@ const designProjects = ['agissons', 'idticketing', 'idmobile'].flatMap((slug) =>
 						</CallToAction>
 						<a class="contact" href="mailto:rigaldo.jeremy@gmail.com">Me contacter</a>
 					</div>
+					<ul class="facts" role="list">
+						<li><strong>ERACOM</strong><span>Graphiste diplômé</span></li>
+						<li><strong>2014</strong><span>Premier site livré</span></li>
+						<li><strong>Full-stack</strong><span>Symfony, React, Odoo</span></li>
+					</ul>
 				</div>
 
-				<img
-					class="portrait"
-					alt="Portrait de Jeremy Rigaldo"
-					width="1312"
-					height="1694"
-					src="/assets/portrait.jpg"
-					fetchpriority="high"
-				/>
+				<figure class="artboard">
+					<figcaption class="artboard-label">
+						<span>Jeremy.fig</span>
+						<span class="artboard-size">1312 × 1694</span>
+					</figcaption>
+					<div class="frame">
+						<img
+							class="portrait"
+							alt="Portrait de Jeremy Rigaldo"
+							width="1312"
+							height="1694"
+							src="/assets/portrait.jpg"
+							fetchpriority="high"
+						/>
+						<i class="corner tl" aria-hidden="true"></i>
+						<i class="corner tr" aria-hidden="true"></i>
+						<i class="corner bl" aria-hidden="true"></i>
+						<i class="corner br" aria-hidden="true"></i>
+					</div>
+					<pre class="snippet" aria-hidden="true"><code><span class="t">&lt;Jeremy</span>
+  <span class="a">design</span>=<span class="s">"UX/UI"</span>
+  <span class="a">code</span>=&#123;[<span class="s">"Symfony"</span>, <span class="s">"React"</span>]&#125;
+  <span class="a">depuis</span>=&#123;<span class="n">2014</span>&#125;
+<span class="t">/&gt;</span></code></pre>
+				</figure>
 			</header>
 
 			<Skills />
@@ -119,16 +142,37 @@ const designProjects = ['agissons', 'idticketing', 'idmobile'].flatMap((slug) =>
 
 <style>
 	.hero {
+		position: relative;
 		display: grid;
 		grid-template-columns: minmax(0, 1fr);
-		gap: 3rem;
+		gap: 3.5rem;
 		padding-top: 1rem;
 	}
 
+	/* Grille de points d'un plan de travail, en fond du hero. */
+	.hero::before {
+		content: '';
+		position: absolute;
+		inset: -3rem -50vw -2rem;
+		z-index: -1;
+		background: radial-gradient(circle, var(--gray-700) 1px, transparent 1.5px) 0 0 / 22px 22px;
+		mask-image: radial-gradient(ellipse 60% 70% at 70% 45%, #000 20%, transparent 75%);
+		opacity: 0.55;
+		pointer-events: none;
+	}
+
+	.kicker {
+		margin-bottom: 1.25rem;
+		font: 600 var(--text-sm) / 1.4 var(--font-body);
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: var(--link-color);
+	}
+
 	.hero h1 {
-		font-size: clamp(2rem, 10.5vw, 3.5rem);
-		line-height: 1.12;
-		letter-spacing: -0.02em;
+		font-size: clamp(2.4rem, 11vw, 3.75rem);
+		line-height: 1.04;
+		letter-spacing: -0.035em;
 		color: var(--gray-0);
 		text-wrap: balance;
 	}
@@ -143,11 +187,11 @@ const designProjects = ['agissons', 'idticketing', 'idmobile'].flatMap((slug) =>
 	}
 
 	.handles {
-		--handle: 0.14em;
+		--handle: 0.13em;
 		--fill: linear-gradient(var(--link-color) 0 0);
 
 		position: absolute;
-		inset: 0.02em 0 -0.06em;
+		inset: 0.04em 0 -0.04em;
 		outline: 2px solid var(--link-color);
 		outline-offset: calc(var(--handle) / -2);
 		background:
@@ -160,25 +204,33 @@ const designProjects = ['agissons', 'idticketing', 'idmobile'].flatMap((slug) =>
 		pointer-events: none;
 	}
 
-	/* « code » : suivi du curseur d'un éditeur de texte. */
+	/* « code » : police à chasse fixe et curseur d'un éditeur. */
 	.code {
+		font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+		font-weight: 600;
+		letter-spacing: -0.06em;
 		white-space: nowrap;
+		background: linear-gradient(90deg, #d27cff, #9d3ee0);
+		-webkit-background-clip: text;
+		background-clip: text;
+		color: transparent;
 	}
 
 	.code::after {
 		content: '';
 		display: inline-block;
-		width: 0.07em;
-		height: 0.86em;
-		margin-inline: 0.06em 0.02em;
-		vertical-align: -0.08em;
-		background: var(--link-color);
+		width: 0.08em;
+		height: 0.82em;
+		margin-inline: 0.08em 0.02em;
+		vertical-align: -0.06em;
+		background: #b45cf0;
 	}
 
 	.pitch {
-		max-width: 34ch;
+		max-width: 36ch;
 		margin-top: 1.5rem;
 		font-size: var(--text-lg);
+		line-height: 1.5;
 		color: var(--gray-200);
 	}
 
@@ -203,48 +255,174 @@ const designProjects = ['agissons', 'idticketing', 'idmobile'].flatMap((slug) =>
 		color: var(--link-color);
 	}
 
-	.portrait {
-		width: 100%;
-		aspect-ratio: 1;
-		object-fit: cover;
-		object-position: 50% 45%;
-		border-radius: 1.5rem;
-		box-shadow: var(--shadow-md);
+	.facts {
+		display: grid;
+		grid-template-columns: repeat(3, auto);
+		justify-content: start;
+		gap: 1.5rem;
+		margin-top: 2.75rem;
+		padding: 1.25rem 0 0;
+		border-top: 1px solid var(--gray-800);
+		list-style: none;
 	}
 
-	@media (min-width: 50em) {
+	.facts li {
+		display: grid;
+		gap: 0.15rem;
+	}
+
+	.facts strong {
+		white-space: nowrap;
+		font: 600 var(--text-lg) / 1.2 var(--font-brand);
+		color: var(--gray-0);
+	}
+
+	.facts span {
+		font-size: var(--text-sm);
+		color: var(--gray-400);
+	}
+
+	/* Le portrait, posé comme un calque sur un plan de travail. */
+	.artboard {
+		position: relative;
+		margin: 0 0 2.5rem;
+		justify-self: center;
+		width: min(100%, 26rem);
+	}
+
+	.artboard-label {
+		display: flex;
+		justify-content: space-between;
+		margin-bottom: 0.5rem;
+		font: 500 0.75rem / 1 ui-monospace, 'SF Mono', Menlo, monospace;
+		color: var(--gray-400);
+	}
+
+	.artboard-size {
+		padding: 0.2rem 0.45rem;
+		border-radius: 0.3rem;
+		background: var(--link-color);
+		color: #fff;
+	}
+
+	.frame {
+		position: relative;
+		outline: 1.5px solid var(--link-color);
+		outline-offset: 6px;
+		border-radius: 1.25rem;
+	}
+
+	.portrait {
+		display: block;
+		width: 100%;
+		aspect-ratio: 4 / 5;
+		object-fit: cover;
+		object-position: 50% 40%;
+		border-radius: 1.25rem;
+		box-shadow: var(--shadow-lg);
+	}
+
+	.corner {
+		position: absolute;
+		width: 11px;
+		height: 11px;
+		background: var(--gray-999);
+		border: 1.5px solid var(--link-color);
+	}
+
+	.tl { top: -12px; left: -12px; }
+	.tr { top: -12px; right: -12px; }
+	.bl { bottom: -12px; left: -12px; }
+	.br { bottom: -12px; right: -12px; }
+
+	.snippet {
+		position: absolute;
+		left: -1rem;
+		bottom: -2.5rem;
+		margin: 0;
+		padding: 1rem 1.25rem;
+		border: 1px solid hsla(280, 60%, 70%, 0.25);
+		border-radius: 1rem;
+		background: hsla(260, 60%, 8%, 0.88);
+		backdrop-filter: blur(10px);
+		box-shadow: 0 24px 48px -20px rgba(28, 0, 86, 0.7);
+		font: 500 0.8rem / 1.6 ui-monospace, 'SF Mono', Menlo, monospace;
+		color: #e9e1f5;
+	}
+
+	.snippet .t { color: #c561f6; }
+	.snippet .a { color: #8fd3ff; }
+	.snippet .s { color: #ffd38f; }
+	.snippet .n { color: #ff9ecb; }
+
+	@media (min-width: 60em) {
 		.hero {
-			grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+			grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
 			align-items: center;
-			gap: 3.5rem;
+			gap: 4.5rem;
 			padding-inline: 2.5rem;
+			min-height: min(46rem, calc(100svh - 7rem));
 		}
 
 		.hero h1 {
-			font-size: clamp(2.75rem, 5.6vw, 5rem);
-			line-height: 1.08;
+			font-size: clamp(3rem, 6.2vw, 5.75rem);
 		}
 
 		.pitch {
 			font-size: var(--text-xl);
-			line-height: 1.4;
+			line-height: 1.45;
 		}
 
-		/* Le portrait reste entier à l'écran, même sur un ordinateur portable. */
+		.facts {
+			gap: 3rem;
+		}
+
+		.artboard {
+			width: 100%;
+			max-width: 27rem;
+			margin-bottom: 0;
+		}
+
 		.portrait {
-			aspect-ratio: 4 / 5;
-			max-height: max(22rem, calc(100svh - 14rem));
-			border-radius: 3rem;
+			max-height: max(22rem, calc(100svh - 16rem));
+		}
+
+		.snippet {
+			left: -3.5rem;
+			bottom: -1.75rem;
+			font-size: 0.85rem;
 		}
 	}
 
 	@media (prefers-reduced-motion: no-preference) {
+		.intro > *,
+		.artboard {
+			animation: rise 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+		}
+
+		.intro > :nth-child(2) { animation-delay: 0.08s; }
+		.intro > :nth-child(3) { animation-delay: 0.16s; }
+		.intro > :nth-child(4) { animation-delay: 0.24s; }
+		.intro > :nth-child(5) { animation-delay: 0.32s; }
+		.artboard { animation-delay: 0.2s; }
+
+		.snippet {
+			animation: rise 0.7s 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+		}
+
 		.handles {
-			animation: select 0.5s 0.25s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+			animation: select 0.5s 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
 		}
 
 		.code::after {
-			animation: blink 1s 0.8s step-end 4;
+			animation: blink 1s 1s step-end infinite;
+		}
+	}
+
+	@keyframes rise {
+		from {
+			opacity: 0;
+			transform: translateY(1.25rem);
 		}
 	}
 
