@@ -182,6 +182,27 @@ declare module 'astro:content' {
   collection: "work";
   data: InferEntrySchema<"work">
 } & { render(): Render[".md"] };
+"assistant-documentaire-ia.md": {
+	id: "assistant-documentaire-ia.md";
+  slug: "assistant-documentaire-ia";
+  body: string;
+  collection: "work";
+  data: InferEntrySchema<"work">
+} & { render(): Render[".md"] };
+"helpdesk-odoo.md": {
+	id: "helpdesk-odoo.md";
+  slug: "helpdesk-odoo";
+  body: string;
+  collection: "work";
+  data: InferEntrySchema<"work">
+} & { render(): Render[".md"] };
+"ia-locale-comptabilite.md": {
+	id: "ia-locale-comptabilite.md";
+  slug: "ia-locale-comptabilite";
+  body: string;
+  collection: "work";
+  data: InferEntrySchema<"work">
+} & { render(): Render[".md"] };
 "iceroll-automatisation.md": {
 	id: "iceroll-automatisation.md";
   slug: "iceroll-automatisation";
@@ -192,6 +213,13 @@ declare module 'astro:content' {
 "iceroll-delice.md": {
 	id: "iceroll-delice.md";
   slug: "iceroll-delice";
+  body: string;
+  collection: "work";
+  data: InferEntrySchema<"work">
+} & { render(): Render[".md"] };
+"identite-et-acces.md": {
+	id: "identite-et-acces.md";
+  slug: "identite-et-acces";
   body: string;
   collection: "work";
   data: InferEntrySchema<"work">
@@ -213,6 +241,13 @@ declare module 'astro:content' {
 "mini-paella-delice.md": {
 	id: "mini-paella-delice.md";
   slug: "mini-paella-delice";
+  body: string;
+  collection: "work";
+  data: InferEntrySchema<"work">
+} & { render(): Render[".md"] };
+"openhome.md": {
+	id: "openhome.md";
+  slug: "openhome";
   body: string;
   collection: "work";
   data: InferEntrySchema<"work">

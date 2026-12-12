@@ -38,7 +38,16 @@ const { Content } = await entry.render();
 							<div class="tags">
 								{entry.data.tags.map((t) => <Pill>{t}</Pill>)}
 							</div>
-							<p class="description">{entry.data.description}</p>
+							<div class="description stack gap-2">
+								{entry.data.status && <strong>{entry.data.status}</strong>}
+								<p>{entry.data.description}</p>
+								{entry.data.ai_note && (
+									<aside class="ai-note">
+										<strong>{entry.data.ai_label}</strong>
+										<p>{entry.data.ai_note}</p>
+									</aside>
+								)}
+							</div>
 						</div>
 					</Hero>
 				</div>
@@ -57,6 +66,20 @@ const { Content } = await entry.render();
 </BaseLayout>
 
 <style>
+	.ai-note {
+		padding: 1rem 1.25rem;
+		border: 1px solid var(--accent-regular);
+		border-left-width: 4px;
+		border-radius: 0.75rem;
+		background: var(--accent-subtle-overlay);
+		text-align: start;
+		font-size: var(--text-md);
+	}
+
+	.ai-note p {
+		margin-top: 0.25rem;
+	}
+
 	header {
 		padding-bottom: 2.5rem;
 		border-bottom: 1px solid var(--gray-800);

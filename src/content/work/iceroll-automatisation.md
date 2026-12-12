@@ -5,6 +5,8 @@ img: /assets/cover-iceroll-ia.jpg
 img_alt: Automatisation de la gestion d'Iceroll Délice avec Odoo, n8n et l'IA
 description: |
   Un ERP Odoo relié à des assistants IA pour alléger l'administratif : devis, e-mails, clients et agenda des événements.
+ai_label: "Codé avec l'IA"
+ai_note: "La mise en place a été faite avec Claude Code, à partir de mes demandes : tous les commits du dépôt sont cosignés par l'IA. J'ai défini les besoins du traiteur, choisi les outils et validé chaque automatisation."
 tags:
   - Odoo
   - n8n

@@ -5,6 +5,8 @@ img: /assets/cover-plateforme.jpg
 img_alt: Plateforme e-commerce et blog multi-boutiques
 description: |
   Une seule API Symfony pour plusieurs boutiques : site public, back-office React et application mobile React Native. Conçue d'abord pour un antiquaire, elle est en préproduction, avec un deuxième site en cours d'intégration.
+ai_label: "Codé avec l'IA"
+ai_note: "Une grande partie du code a été écrite par Claude Code, à partir de mes demandes : 55 % des 459 commits sont cosignés par l'IA. J'ai conçu le produit, l'interface et l'architecture, et j'ai validé chaque fonctionnalité."
 tags:
   - Symfony
   - API Platform
