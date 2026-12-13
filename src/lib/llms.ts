@@ -4,7 +4,7 @@ import { SITE } from './seo';
 // Textes communs aux fichiers llms.txt et llms-full.txt.
 export const intro = `# Jeremy Rigaldo
 
-> Designer UX/UI et développeur web. Graphiste diplômé de l'ERACOM (CFC, 2014), il dessine et code des interfaces depuis 2014. Il travaille aujourd'hui en R&D chez Protocol SA, où il conçoit des applications d'IA qui automatisent des processus métier sans que l'utilisateur ait à écrire de prompt.
+> Designer UX/UI et développeur web, dans la région lausannoise (Vaud, Suisse). Graphiste diplômé de l'ERACOM (CFC, 2014), il dessine et code des interfaces depuis 2014. Il travaille aujourd'hui en R&D chez Protocol SA, où il conçoit des applications d'IA qui automatisent des processus métier sans que l'utilisateur ait à écrire de prompt.
 
 - Design : parcours utilisateur, maquettes, prototypes, identité visuelle, suite Adobe.
 - Développement web : PHP avec Symfony, API Platform et Doctrine, JavaScript et TypeScript avec React, React Native, Next.js et Astro, PostgreSQL, MySQL, Odoo.

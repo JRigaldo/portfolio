@@ -13,6 +13,8 @@ export const person = {
 	jobTitle: 'Designer UX/UI, développeur web et R&D en IA',
 	description:
 		"Graphiste de formation et développeur web depuis 2014. Il conçoit des applications d'IA faciles à utiliser, qui automatisent des processus métier sans prompt.",
+	address: { '@type': 'PostalAddress', addressRegion: 'Vaud', addressCountry: 'CH' },
+	areaServed: ['Lausanne et environs', 'Canton de Vaud', 'Suisse romande'],
 	worksFor: { '@type': 'Organization', name: 'Protocol SA', url: 'https://protocol.ch/' },
 	alumniOf: { '@type': 'EducationalOrganization', name: 'ERACOM, École romande d’arts et communication' },
 	knowsAbout: [
