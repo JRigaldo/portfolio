@@ -9,7 +9,7 @@ export const person = {
 	'@id': PERSON_ID,
 	name: 'Jeremy Rigaldo',
 	url: `${SITE}/`,
-	image: `${SITE}/assets/portrait.jpg`,
+	image: `${SITE}/assets/portrait-jeremy.jpg`,
 	jobTitle: 'Designer UX/UI, développeur web et R&D en IA',
 	description:
 		"Graphiste de formation et développeur web depuis 2014. Il conçoit des applications d'IA faciles à utiliser, qui automatisent des processus métier sans prompt.",
