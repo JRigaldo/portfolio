@@ -5,9 +5,9 @@ status: Service d'authentification prêt, coffre en développement
 img: /assets/cover-identite-acces.jpg
 img_alt: "Schéma : l'utilisateur se connecte au service d'authentification, qui délivre un jeton aux outils ; le coffre d'accès fournit les identifiants"
 description: |
-  Le socle de sécurité commun à mes outils d'IA : un service de connexion unique qui délivre des jetons signés, et un coffre qui prête des identifiants aux outils, avec une trace à chaque fois.
+  Le socle de sécurité de mes outils d'IA. Un service de connexion unique délivre des jetons signés, et un coffre prête des identifiants aux outils, en gardant chaque fois une trace.
 ai_label: "Codé avec l'IA"
-ai_note: "La grande majorité du code a été écrite par Claude Code, à partir de mes demandes : 88 % des 905 commits sont cosignés par l'IA. Mon rôle : définir le besoin et le modèle de menace, trancher les choix de sécurité et valider chaque étape."
+ai_note: "La plus grande partie du code a été écrite par Claude Code, sur mes indications. 88 % des 905 commits portent sa signature. J'ai défini le besoin et le modèle de menace, tranché les choix de sécurité et validé chaque étape."
 tags:
   - Sécurité
   - Python
@@ -17,20 +17,21 @@ tags:
 
 ## Une seule porte d'entrée
 
-> Le maillon le plus exposé se conçoit en premier
+> Ce qui est le plus exposé se construit en premier.
 
-Mes applications d'IA manipulent des données comptables et des documents internes. Plutôt que de gérer la connexion dans chacune, j'ai construit deux services communs.
+Mes applications d'IA touchent à des données comptables et à des documents internes. Plutôt que de refaire la connexion dans chacune, j'ai bâti deux services communs.
 
 #### Le service d'authentification
 
-- Connexion par mot de passe, par l'annuaire de l'entreprise (LDAPS) ou sans saisie grâce à Kerberos.
-- Jetons courts signés (JWT ES256) que chaque application vérifie avec une clé publique, sans secret partagé.
-- Rotation des clés, clé privée chiffrée au repos, verrouillage après plusieurs échecs, journal d'audit.
-- Déploiement Docker derrière Caddy, image non root et intégration continue sur GitHub Actions.
+On s'y connecte avec un mot de passe, par l'annuaire de l'entreprise (LDAPS), ou sans rien saisir grâce à Kerberos. Le service délivre des jetons courts et signés (JWT ES256). Chaque application les vérifie avec une clé publique, sans qu'aucun secret ne soit partagé.
+
+Les clés tournent, la clé privée est chiffrée au repos, et un compte se verrouille après plusieurs échecs. Tout est consigné dans un journal d'audit. Le service tourne dans Docker derrière Caddy, avec une image qui n'a pas les droits root et une intégration continue sur GitHub Actions.
 
 #### Le coffre d'accès
 
-Quand un outil doit se connecter à une application tierce au nom d'un utilisateur, il demande l'identifiant au coffre. Il l'obtient pour une durée limitée, avec une preuve signée, une trace, et l'accès reste révocable. J'ai écrit le modèle de menace avant la moindre interface, puis un SDK Python pour les outils qui l'utilisent. Une application Flutter permet à chacun de gérer ses accès.
+Il arrive qu'un outil doive se connecter à une application tierce au nom d'un utilisateur. Il demande alors l'identifiant au coffre, qui le lui prête pour un temps limité, contre une preuve signée. L'emprunt laisse une trace et peut être révoqué.
+
+J'ai écrit le modèle de menace avant de dessiner la moindre interface, puis un SDK Python pour les outils qui s'en servent. Une application Flutter permet à chacun de gérer ses propres accès.
 
 #### Technologies
 

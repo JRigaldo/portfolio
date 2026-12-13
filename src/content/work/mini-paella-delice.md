@@ -4,7 +4,7 @@ publishDate: 2025-01-18 00:00:00
 img: /assets/cover-traiteurs.jpg
 img_alt: Pages d'accueil des sites des traiteurs Mini-Délice et Paella Délice
 description: |
-  Deux sites vitrines rapides pour des services de traiteur en Suisse romande, avec demande de devis en ligne.
+  Deux sites vitrines légers pour des traiteurs de Suisse romande, avec demande de devis en ligne.
 tags:
   - Astro
   - Tailwind CSS
@@ -18,9 +18,9 @@ tags:
 
 ## Deux traiteurs, une même recette
 
-> Aller à l'essentiel : le menu, puis la demande de devis
+> Le menu d'abord, puis la demande de devis.
 
-J'ai adapté des thèmes Astro open source à l'identité de chaque marque, puis développé les formulaires de devis et de contact. Les pages sont générées à l'avance, ce qui les rend légères et simples à héberger.
+J'ai pris des thèmes Astro open source et je les ai pliés à l'identité de chaque marque. J'ai ensuite développé les formulaires de devis et de contact. Les pages sont générées à l'avance, si bien qu'elles restent légères et faciles à héberger.
 
 #### Technologies
 

@@ -5,9 +5,9 @@ status: En production
 img: /assets/cover-helpdesk-odoo.jpg
 img_alt: "Schéma : un ticket Odoo avec son temps facturable, exporté vers le logiciel de suivi du temps, entouré des modules développés"
 description: |
-  Une dizaine de modules Odoo 18 pour une entreprise de support informatique : du ticket à la facturation, avec la documentation technique et les alertes automatiques.
+  Une dizaine de modules Odoo 18 pour une entreprise de support informatique. Ils suivent une demande du ticket jusqu'à la facture, avec la documentation technique et les alertes automatiques.
 ai_label: "Assisté par l'IA"
-ai_note: "Développé avec l'aide de Cursor et de Claude Code. Seuls 28 des 534 commits sont cosignés par l'IA, mais le journal du projet montre que l'IA a servi dans de nombreuses sessions. J'ai analysé les besoins de l'entreprise, conçu les modules et suivi leur mise en production."
+ai_note: "Développé avec l'aide de Cursor et de Claude Code. Seuls 28 des 534 commits portent la signature de l'IA, mais le journal du projet montre qu'elle a servi dans bien des sessions. J'ai analysé les besoins de l'entreprise, conçu les modules et suivi leur mise en production."
 tags:
   - Odoo 18
   - Python
@@ -15,23 +15,21 @@ tags:
   - Docker
 ---
 
-## Du ticket à la facturation
+## Du ticket à la facture
 
-> Saisir une fois, retrouver partout
+> Saisir une fois, retrouver partout.
 
-Une entreprise de support informatique reçoit ses demandes dans le Helpdesk d'Odoo, mais facture son temps dans un autre logiciel. J'ai développé les modules qui relient les deux et qui suppriment la ressaisie.
+Une entreprise de support informatique reçoit ses demandes dans le Helpdesk d'Odoo, mais facture son temps dans un autre logiciel. Entre les deux, on ressaisissait. J'ai écrit les modules qui les relient.
 
-#### Les modules que j'ai développés
+#### Les modules
 
-- **API de tickets** : création de tickets depuis le site web et d'autres outils, avec une file d'attente pour ne rien perdre.
-- **Activités et frais facturables** : saisie du temps et des frais sur chaque ticket, puis export vers le logiciel de suivi du temps avec le numéro du ticket.
-- **Import** des groupes, activités et historiques depuis Excel ou CSV.
-- **Contrôle des heures** : écart quotidien entre la présence et le temps saisi.
-- **Clients privés** : une base séparée pour les particuliers, avec des droits d'accès dédiés.
-- **Documentation technique** : procédures et infrastructures rangées par client, retrouvables lors d'une intervention.
-- **Alertes automatiques** : les alertes de sauvegarde et de supervision deviennent des tickets grâce à un flux n8n.
+Une API de tickets accueille les demandes venues du site web et d'autres outils. Une file d'attente veille à ce qu'aucune ne se perde.
 
-J'ai aussi mis en place l'environnement Docker de développement et une préproduction, pour tester chaque évolution avec de vraies données avant la mise en production.
+Sur chaque ticket, le technicien note son temps et ses frais. Ils partent ensuite vers le logiciel de suivi du temps, avec le numéro du ticket. Un autre module importe depuis Excel ou CSV les groupes, les activités et l'historique. Un autre encore compare chaque jour la présence et le temps saisi, et montre l'écart.
+
+Les particuliers ont leur propre base, séparée, avec des droits d'accès à part. La documentation technique, procédures et infrastructures, est rangée par client, pour qu'on la retrouve en pleine intervention. Enfin, un flux n8n transforme les alertes de sauvegarde et de supervision en tickets.
+
+J'ai aussi monté l'environnement Docker de développement et une préproduction. Chaque évolution y est essayée sur de vraies données avant d'aller en production.
 
 #### Technologies
 

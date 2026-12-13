@@ -3,7 +3,8 @@ title: ID Ticketing app
 publishDate: 2019-12-01 00:00:00
 img: /assets/cover-idticketing.jpg
 img_alt: "Page d'accueil d'IDTicketing, avec les webshops présentés sous forme de cartes"
-description: Générateur de webshop accompagné d'une application web pour promouvoir les produits en solde et les campagnes publicitaires via un marketing par SMS
+description: |
+  Un générateur de webshops, accompagné d'une application web qui fait connaître les promotions et les campagnes publicitaires par SMS.
 tags:
   - Design
   - Dev
@@ -17,16 +18,15 @@ tags:
 
 ##### L'application IDTicketing
 
-IDTicketing est un générateur de sites e-commerce conçu sur mesure à l'aide d'un tableau de bord. Chaque site e-commerce peut proposer des produits, une billetterie, mais aussi des promotions. La communication des promotions se fait par l'envoi de SMS. Le SMS contient un lien redirigeant directement vers l'application du même nom promouvant les campagnes publicitaires de tous les webshops.
+IDTicketing fabrique des sites e-commerce sur mesure, depuis un tableau de bord. Chaque boutique peut vendre des produits et des billets, et proposer des promotions. Celles-ci sont annoncées par SMS. Le message contient un lien vers l'application du même nom, qui rassemble les campagnes publicitaires de toutes les boutiques.
 
 ##### Les webshops
 
-L'administration d'IDTicketing permet de créer des webshops à la volée avec certains modèles de template. Le site <a href="https://mycma.idticketing.ch/webshop/forfaits-ski-snowpark/crans-montana" target="_blank">mycma.idticketing.ch</a> ou <a href="https://mycmaapp.ch" target="_blank">mycmaapp.ch</a> en sont un bel exemple.
-Les articles tagués comme promotionnels se retrouvaient sur le carnet de tickets du carrousel de l'application où se retrouvent les campagnes publicitaires de chaque webshop.
+Depuis l'administration, on crée une boutique à la volée, à partir de quelques modèles. <a href="https://mycma.idticketing.ch/webshop/forfaits-ski-snowpark/crans-montana" target="_blank">mycma.idticketing.ch</a> ou <a href="https://mycmaapp.ch" target="_blank">mycmaapp.ch</a> en sont de bons exemples. Les articles marqués comme promotionnels rejoignaient le carnet de tickets, ce carrousel de l'application où se retrouvent les campagnes de chaque boutique.
 
 ##### Le site vitrine
 
-Tous les webshops sont présentés sur la home du site vitrine afin de centraliser toutes les boutiques faisant partie du mobile marketing d'IDTicketing sur une seule page. 
+La page d'accueil du site vitrine réunit sur une seule page toutes les boutiques du marketing mobile d'IDTicketing.
 
 <figure>
 <img src="/assets/idticketing-a-propos.jpg" width="1472" height="871" loading="lazy" alt="Page À propos d'IDTicketing, entourée de photos d'événements" />
@@ -35,8 +35,8 @@ Tous les webshops sont présentés sur la home du site vitrine afin de centralis
 
 #### L'application
 
-À l'aide de l'architecte développeur, j'ai conçu les interfaces de l'application web qui demandaient de mettre en avant l'image de promotion, le QR Code utile à la lecture de la promotion et toutes les informations annexes que le marchand pourrait souhaiter avoir sur son "ticket". Les tickets peuvent être des tickets d'événements, des produits ou des campagnes marketing.
+Avec l'architecte développeur, j'ai conçu les écrans de l'application web. Il fallait y mettre en avant l'image de la promotion, le QR code qui permet de la lire, et toutes les informations que le marchand voulait voir figurer sur son « ticket ». Un ticket pouvait être un billet d'événement, un produit ou une campagne marketing.
 
 #### Technologies
 
-Symfony, MySQL, JQuery 
+Symfony, MySQL, jQuery

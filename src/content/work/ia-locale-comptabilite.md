@@ -5,9 +5,9 @@ status: En développement, données de test
 img: /assets/cover-ia-locale.jpg
 img_alt: "Schéma de la chaîne : capturer, concevoir, simuler, puis appliquer après validation humaine"
 description: |
-  Trois applications qui transforment un processus comptable répétitif en pipeline d'IA, sans qu'aucune donnée ne quitte l'entreprise. Rien n'est écrit dans la comptabilité sans validation humaine.
+  Trois applications qui apprennent un processus comptable en le regardant faire, puis le rejouent. Aucune donnée ne quitte l'entreprise, et rien n'entre dans la comptabilité sans qu'un humain l'ait validé.
 ai_label: "Codé avec l'IA"
-ai_note: "La grande majorité du code a été écrite par Claude Code, à partir de mes demandes : 81 % des 1 739 commits des trois applications sont cosignés par l'IA. Mon rôle : définir le besoin, fixer l'architecture et les règles de sécurité, trancher les choix et valider chaque étape."
+ai_note: "La plus grande partie du code a été écrite par Claude Code, sur mes indications. Sur les 1 739 commits des trois applications, 81 % portent sa signature. J'ai défini le besoin, fixé l'architecture et les règles de sécurité, tranché les choix et validé chaque étape."
 tags:
   - IA locale
   - Python
@@ -16,23 +16,25 @@ tags:
   - Architecture
 ---
 
-## Automatiser sans perdre la main
+## Automatiser sans lâcher la main
 
-> L'IA prépare, l'humain décide
+> L'IA prépare. L'humain décide.
 
-Dans une PME, une bonne partie du travail comptable se répète d'un mois à l'autre. Je conçois une chaîne d'outils qui observe ces tâches, les décrit sous forme de pipeline puis les rejoue dans le logiciel de comptabilité WinBiz. Tout tourne sur les machines du client, avec des modèles d'IA locaux.
+Dans une PME, le travail comptable revient chaque mois avec les mêmes gestes. Je construis une chaîne d'outils qui observe ces gestes, les met à plat sous forme de pipeline, puis les rejoue dans WinBiz, le logiciel de comptabilité. Tout se passe sur les machines du client, avec des modèles d'IA qui ne sortent pas de ses murs.
 
-#### Trois applications, un rôle chacune
+#### Trois applications, trois métiers
 
-- **Process Capture**, application de bureau en Flutter pour Windows et macOS : elle enregistre les écrans d'un processus métier, seulement pendant une session que l'utilisateur démarre et arrête lui-même. Les données restent sur l'ordinateur et peuvent être chiffrées.
-- **Pipeline Designer**, application de bureau en Python et PySide6 : elle propose un pipeline sous forme de graphe, permet de le corriger graphiquement, le valide, puis exporte un contrat d'exécution. Elle n'exécute jamais rien elle-même.
-- **Le moteur d'exécution**, en FastAPI et LangGraph : il lit la comptabilité, rejoue le pipeline à blanc, montre chaque écriture prévue et n'applique rien sans validation. Il génère aussi des documents et alimente un corpus que l'on peut interroger.
+La première s'appelle **Process Capture**. C'est une application de bureau en Flutter, pour Windows et macOS, qui enregistre les écrans d'un processus métier. Elle ne tourne que pendant une session que l'utilisateur ouvre et ferme lui-même. Les enregistrements restent sur son ordinateur et peuvent être chiffrés.
+
+La deuxième, **Pipeline Designer**, est écrite en Python avec PySide6. Elle propose un pipeline sous forme de graphe, qu'on corrige à la souris, qu'on valide, puis qu'on exporte comme un contrat d'exécution. Elle-même n'exécute jamais rien.
+
+La troisième est le **moteur d'exécution**, en FastAPI et LangGraph. Il lit la comptabilité, rejoue le pipeline à blanc et montre chaque écriture qu'il compte passer. Il n'applique rien sans validation. Il sait aussi produire des documents et nourrir un corpus qu'on peut interroger.
 
 #### Ma façon de travailler
 
-Le principe qui guide le projet : aucune partie n'affirme plus que ce qu'elle a mesuré. Chaque étape est validée par des tests, dont des tests qui cherchent volontairement à contourner les protections. Les décisions d'architecture sont consignées au fur et à mesure.
+Une règle tient le projet debout. Aucune pièce n'affirme plus que ce qu'elle a mesuré. Chaque étape passe par des tests, dont certains cherchent exprès à forcer les protections, et chaque décision d'architecture est notée au moment où elle se prend.
 
-La lecture de vraies données comptables est la prochaine étape. Jusqu'ici, tout a été vérifié sur des données de test.
+La prochaine étape sera de lire de vraies données comptables. Jusqu'ici, tout a été vérifié sur des données de test.
 
 #### Technologies
 

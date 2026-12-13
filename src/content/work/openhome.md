@@ -5,9 +5,9 @@ status: MVP en développement
 img: /assets/cover-openhome.jpg
 img_alt: "Schéma du parcours : visite vidéo, lots, enchères, puis facture au gagnant"
 description: |
-  Une plateforme d'enchères en ligne pour vendre le contenu d'un logement à vider : succession, déménagement ou départ en EMS.
+  Une plateforme d'enchères en ligne pour vendre ce que contient un logement à vider, après une succession, un déménagement ou un départ en EMS.
 ai_label: "Codé avec l'IA"
-ai_note: "Une grande partie du code a été écrite par Claude Code, à partir de mes demandes : 161 des 266 commits sont cosignés par l'IA. J'ai défini l'architecture et les règles métier, et j'ai validé chaque étape."
+ai_note: "Une bonne partie du code a été écrite par Claude Code, sur mes indications. 161 des 266 commits portent sa signature. J'ai défini l'architecture et les règles métier, et j'ai validé chaque étape."
 tags:
   - Astro
   - Symfony
@@ -17,15 +17,17 @@ tags:
 
 ## Vendre un logement, pièce par pièce
 
-> Voir l'objet dans son contexte avant d'enchérir
+> Voir l'objet chez lui avant d'enchérir.
 
-Chaque vente correspond à un logement, présenté avec une vidéo de visite et une liste de lots. Les acheteurs consultent librement, puis enchérissent avec un compte vérifié. À la clôture, chaque gagnant reçoit une seule facture pour tous ses lots.
+Chaque vente est un logement. On le visite en vidéo, puis on parcourt la liste des lots. Tout le monde peut regarder, mais il faut un compte vérifié pour enchérir. À la clôture, chaque gagnant reçoit une seule facture pour tous ses lots.
 
 #### Mon travail
 
-- **Architecture** : un dépôt unique avec un site public en Astro et une API Symfony avec API Platform, un back-office EasyAdmin et des tâches de fond.
-- **Règles d'enchères** : paliers de mise selon le prix courant, personnalisables par vente, et prolongation automatique quand une offre arrive dans les dernières minutes.
-- **Parcours acheteur** : inscription avec vérification de l'e-mail et du téléphone, suivi des mises et facture avec QR-facture suisse ou TWINT.
+J'ai posé l'architecture. Un seul dépôt réunit un site public en Astro, une API Symfony avec API Platform, un back-office EasyAdmin et des tâches de fond.
+
+J'ai écrit les règles des enchères. Le palier de mise suit le prix courant et peut être ajusté pour chaque vente. Quand une offre tombe dans les dernières minutes, la vente se prolonge d'elle-même.
+
+J'ai construit le parcours de l'acheteur, depuis l'inscription, avec vérification de l'e-mail et du téléphone, jusqu'à la facture, payable par QR-facture suisse ou par TWINT, en passant par le suivi de ses mises.
 
 Le MVP est en cours de validation.
 
