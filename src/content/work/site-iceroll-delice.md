@@ -1,5 +1,5 @@
 ---
-title: Iceroll Délice app
+title: "Site et plateforme de devis Iceroll Délice"
 publishDate: 2026-11-11 00:00:00
 img: /assets/cover-iceroll.jpg
 img_alt: "Page d'accueil du site d'Iceroll Délice, avec un pot de glaces roulées aux fraises"

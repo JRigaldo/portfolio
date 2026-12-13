@@ -1,5 +1,5 @@
 ---
-title: OpenHome
+title: "OpenHome, enchères en ligne"
 publishDate: 2026-09-20 00:00:00
 status: MVP en développement
 img: /assets/cover-openhome.jpg

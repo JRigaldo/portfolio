@@ -1,24 +1,56 @@
 ---
 import '../styles/global.css';
+import { SITE_NAME } from '../lib/seo';
 
 interface Props {
 	title?: string | undefined;
 	description?: string | undefined;
+	image?: string | undefined;
+	imageAlt?: string | undefined;
+	type?: 'website' | 'article' | 'profile';
+	jsonLd?: string | undefined;
+	noindex?: boolean;
 }
 
 const {
-	title = 'Jeremy Rigaldo | Designer UX/UI et développeur full-stack',
+	title = 'Jeremy Rigaldo | Designer UX/UI et développeur web',
 	description = 'Portfolio de Jeremy Rigaldo, designer UX/UI et graphiste diplômé, développeur web et R&D en IA : des outils d’IA faciles à utiliser.',
+	image = '/assets/portrait.jpg',
+	imageAlt = 'Portrait de Jeremy Rigaldo',
+	type = 'website',
+	jsonLd,
+	noindex = false,
 } = Astro.props;
+
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const imageUrl = new URL(image, Astro.site);
 ---
 
 <meta charset="UTF-8" />
-<meta name="description" property="og:description" content={description} />
 <meta name="viewport" content="width=device-width" />
-<meta name="generator" content={Astro.generator} />
 <title>{title}</title>
+<meta name="description" content={description} />
+<meta name="author" content="Jeremy Rigaldo" />
+{noindex ? <meta name="robots" content="noindex, follow" /> : <link rel="canonical" href={canonical} />}
+
+<meta property="og:type" content={type} />
+<meta property="og:site_name" content={SITE_NAME} />
+<meta property="og:locale" content="fr_CH" />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonical} />
+<meta property="og:image" content={imageUrl} />
+<meta property="og:image:alt" content={imageAlt} />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={imageUrl} />
+<meta name="theme-color" content="#7611a6" />
 
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="sitemap" href="/sitemap.xml" />
+<link rel="alternate" type="text/plain" title="Résumé pour les assistants IA" href="/llms.txt" />
+{jsonLd && <script type="application/ld+json" set:html={jsonLd} />}
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link

@@ -23,7 +23,7 @@ Protocol SA accompagne les PME vaudoises dans leur informatique depuis 1988. Il 
 
 WordPress sert de coulisses. Il n'a pas d'interface publique, et l'équipe y gère les pages, les solutions et les actualités. Devant, un front-end en Next.js et React va chercher ces contenus par GraphQL, avec Apollo, et les met en forme avec Tailwind CSS.
 
-Le formulaire de demande de support est protégé par reCAPTCHA. Il crée directement un ticket dans le [helpdesk Odoo](/work/helpdesk-odoo/), en passant par une file d'attente WordPress.
+Le formulaire de demande de support est protégé par reCAPTCHA. Il crée directement un ticket dans le [helpdesk Odoo](/projets/helpdesk-odoo-sur-mesure/), en passant par une file d'attente WordPress.
 
 Le site n'a jamais cessé d'évoluer. Entre novembre 2024 et mai 2026, il a reçu 251 commits.
 

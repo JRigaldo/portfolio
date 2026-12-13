@@ -1,5 +1,5 @@
 ---
-title: AG!SSONS web site
+title: "Site web d'AG!SSONS"
 publishDate: 2024-10-02 00:00:00
 img: /assets/cover-agissons.jpg
 img_alt: "Page d'accueil du site d'AG!SSONS, avec l'appel pour les transports publics"

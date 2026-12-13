@@ -175,13 +175,6 @@ declare module 'astro:content' {
 
 	type ContentEntryMap = {
 		"work": {
-"agissons.md": {
-	id: "agissons.md";
-  slug: "agissons";
-  body: string;
-  collection: "work";
-  data: InferEntrySchema<"work">
-} & { render(): Render[".md"] };
 "assistant-documentaire-ia.md": {
 	id: "assistant-documentaire-ia.md";
   slug: "assistant-documentaire-ia";
@@ -189,86 +182,93 @@ declare module 'astro:content' {
   collection: "work";
   data: InferEntrySchema<"work">
 } & { render(): Render[".md"] };
-"elo-gestion-documentaire.md": {
-	id: "elo-gestion-documentaire.md";
-  slug: "elo-gestion-documentaire";
+"authentification-et-coffre-acces.md": {
+	id: "authentification-et-coffre-acces.md";
+  slug: "authentification-et-coffre-acces";
   body: string;
   collection: "work";
   data: InferEntrySchema<"work">
 } & { render(): Render[".md"] };
-"helpdesk-odoo.md": {
-	id: "helpdesk-odoo.md";
-  slug: "helpdesk-odoo";
+"automatisation-comptable-ia-locale.md": {
+	id: "automatisation-comptable-ia-locale.md";
+  slug: "automatisation-comptable-ia-locale";
   body: string;
   collection: "work";
   data: InferEntrySchema<"work">
 } & { render(): Render[".md"] };
-"ia-locale-comptabilite.md": {
-	id: "ia-locale-comptabilite.md";
-  slug: "ia-locale-comptabilite";
+"helpdesk-odoo-sur-mesure.md": {
+	id: "helpdesk-odoo-sur-mesure.md";
+  slug: "helpdesk-odoo-sur-mesure";
   body: string;
   collection: "work";
   data: InferEntrySchema<"work">
 } & { render(): Render[".md"] };
-"iceroll-automatisation.md": {
-	id: "iceroll-automatisation.md";
-  slug: "iceroll-automatisation";
+"iceroll-delice-odoo-ia.md": {
+	id: "iceroll-delice-odoo-ia.md";
+  slug: "iceroll-delice-odoo-ia";
   body: string;
   collection: "work";
   data: InferEntrySchema<"work">
 } & { render(): Render[".md"] };
-"iceroll-delice.md": {
-	id: "iceroll-delice.md";
-  slug: "iceroll-delice";
+"idticketing-webshops-sms.md": {
+	id: "idticketing-webshops-sms.md";
+  slug: "idticketing-webshops-sms";
   body: string;
   collection: "work";
   data: InferEntrySchema<"work">
 } & { render(): Render[".md"] };
-"identite-et-acces.md": {
-	id: "identite-et-acces.md";
-  slug: "identite-et-acces";
+"openhome-encheres-en-ligne.md": {
+	id: "openhome-encheres-en-ligne.md";
+  slug: "openhome-encheres-en-ligne";
   body: string;
   collection: "work";
   data: InferEntrySchema<"work">
 } & { render(): Render[".md"] };
-"idmobile.md": {
-	id: "idmobile.md";
-  slug: "idmobile";
+"plateforme-e-commerce-multi-boutiques.md": {
+	id: "plateforme-e-commerce-multi-boutiques.md";
+  slug: "plateforme-e-commerce-multi-boutiques";
   body: string;
   collection: "work";
   data: InferEntrySchema<"work">
 } & { render(): Render[".md"] };
-"idticketing.md": {
-	id: "idticketing.md";
-  slug: "idticketing";
+"site-agissons.md": {
+	id: "site-agissons.md";
+  slug: "site-agissons";
   body: string;
   collection: "work";
   data: InferEntrySchema<"work">
 } & { render(): Render[".md"] };
-"mini-paella-delice.md": {
-	id: "mini-paella-delice.md";
-  slug: "mini-paella-delice";
+"site-iceroll-delice.md": {
+	id: "site-iceroll-delice.md";
+  slug: "site-iceroll-delice";
   body: string;
   collection: "work";
   data: InferEntrySchema<"work">
 } & { render(): Render[".md"] };
-"openhome.md": {
-	id: "openhome.md";
-  slug: "openhome";
+"site-id-mobile.md": {
+	id: "site-id-mobile.md";
+  slug: "site-id-mobile";
   body: string;
   collection: "work";
   data: InferEntrySchema<"work">
 } & { render(): Render[".md"] };
-"plateforme-multi-boutiques.md": {
-	id: "plateforme-multi-boutiques.md";
-  slug: "plateforme-multi-boutiques";
+"site-protocol-nextjs-wordpress.md": {
+	id: "site-protocol-nextjs-wordpress.md";
+  slug: "site-protocol-nextjs-wordpress";
   body: string;
   collection: "work";
   data: InferEntrySchema<"work">
 } & { render(): Render[".md"] };
-"site-protocol.md": {
-	id: "site-protocol.md";
-  slug: "site-protocol";
+"sites-mini-delice-paella-delice.md": {
+	id: "sites-mini-delice-paella-delice.md";
+  slug: "sites-mini-delice-paella-delice";
+  body: string;
+  collection: "work";
+  data: InferEntrySchema<"work">
+} & { render(): Render[".md"] };
+"workflows-elo-protopack.md": {
+	id: "workflows-elo-protopack.md";
+  slug: "workflows-elo-protopack";
   body: string;
   collection: "work";
   data: InferEntrySchema<"work">

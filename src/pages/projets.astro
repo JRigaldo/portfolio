@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { ld, person, website, SITE } from '../lib/seo';
 
 import BaseLayout from '../layouts/BaseLayout.astro';
 
@@ -14,8 +15,25 @@ const projects = (await getCollection('work')).sort(
 ---
 
 <BaseLayout
-	title="Mes travaux | Jeremy Rigaldo"
-	description="Projets de Jeremy Rigaldo, designer UX/UI et développeur full-stack : interfaces, identités visuelles, applications Symfony et React."
+	title="Projets de Jeremy Rigaldo | Design UX/UI, sites web et applications d'IA"
+	description="Projets de Jeremy Rigaldo, designer UX/UI et développeur web : interfaces, identités visuelles, applications Symfony, React et Odoo, outils d'IA locaux."
+	jsonLd={ld(website, person, {
+		'@type': 'CollectionPage',
+		url: `${SITE}/projets/`,
+		name: 'Projets de Jeremy Rigaldo',
+		inLanguage: 'fr-CH',
+		isPartOf: { '@id': website['@id'] },
+		author: { '@id': person['@id'] },
+		mainEntity: {
+			'@type': 'ItemList',
+			itemListElement: projects.map((p, i) => ({
+				'@type': 'ListItem',
+				position: i + 1,
+				url: `${SITE}/projets/${p.slug}/`,
+				name: p.data.title,
+			})),
+		},
+	})}
 >
 	<div class="stack gap-20">
 		<main class="wrapper stack gap-8">

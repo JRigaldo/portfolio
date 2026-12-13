@@ -1,5 +1,5 @@
 ---
-title: ID Ticketing app
+title: "IDTicketing, webshops et marketing SMS"
 publishDate: 2019-12-01 00:00:00
 img: /assets/cover-idticketing.jpg
 img_alt: "Page d'accueil d'IDTicketing, avec les webshops présentés sous forme de cartes"

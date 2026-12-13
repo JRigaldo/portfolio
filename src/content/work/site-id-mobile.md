@@ -1,5 +1,5 @@
 ---
-title: IDMobile web site
+title: "Site web d'ID Mobile"
 publishDate: 2024-02-02 00:00:00
 img: /assets/cover-idmobile.jpg
 img_alt: "Page d'accueil du site d'ID Mobile en 2023, avec son bandeau violet en diagonale"

@@ -1,0 +1,5 @@
+# Tout le site peut être lu, par les moteurs de recherche comme par les assistants IA.
+User-agent: *
+Allow: /
+
+Sitemap: https://jeremyrigaldo.ch/sitemap.xml

@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { ld, person, website } from '../lib/seo';
 
 // Layout import — provides basic page elements: <head>, <nav>, <footer> etc.
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -17,12 +18,12 @@ import Skills from '../components/Skills.astro';
 // Projects featured for their technical work
 const work = await getCollection('work');
 
-const projects = ['plateforme-multi-boutiques', 'ia-locale-comptabilite', 'assistant-documentaire-ia', 'helpdesk-odoo'].flatMap(
+const projects = ['plateforme-e-commerce-multi-boutiques', 'automatisation-comptable-ia-locale', 'assistant-documentaire-ia', 'helpdesk-odoo-sur-mesure'].flatMap(
 	(slug) => work.filter((project) => project.slug === slug)
 );
 
 // Projets mis en avant pour leur design, dans cet ordre
-const designProjects = ['agissons', 'idticketing', 'idmobile'].flatMap((slug) =>
+const designProjects = ['site-agissons', 'idticketing-webshops-sms', 'site-id-mobile'].flatMap((slug) =>
 	work.filter((project) => project.slug === slug)
 );
 
@@ -30,7 +31,10 @@ const designProjects = ['agissons', 'idticketing', 'idmobile'].flatMap((slug) =>
 // https://docs.astro.build/core-concepts/astro-components/
 ---
 
-<BaseLayout>
+<BaseLayout
+	title="Jeremy Rigaldo | Designer UX/UI et développeur d'outils d'IA"
+	jsonLd={ld(website, person)}
+>
 	<div class="stack gap-20 lg:gap-48">
 		<div class="wrapper stack gap-8 lg:gap-20">
 			<header class="hero">
@@ -47,7 +51,7 @@ const designProjects = ['agissons', 'idticketing', 'idmobile'].flatMap((slug) =>
 						main jusqu'au bout.
 					</p>
 					<div class="actions">
-						<CallToAction href="/work/">
+						<CallToAction href="/projets/">
 							Voir mes projets
 							<Icon icon="arrow-right" size="1.2em" />
 						</CallToAction>
@@ -130,7 +134,7 @@ const designProjects = ['agissons', 'idticketing', 'idmobile'].flatMap((slug) =>
 				</div>
 
 				<div class="cta">
-					<CallToAction href="/work/">
+					<CallToAction href="/projets/">
 						Voir tous les projets
 						<Icon icon="arrow-right" size="1.2em" />
 					</CallToAction>

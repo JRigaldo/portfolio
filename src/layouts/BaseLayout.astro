@@ -10,14 +10,19 @@ import Footer from '../components/Footer.astro';
 interface Props {
 	title?: string | undefined;
 	description?: string | undefined;
+	image?: string | undefined;
+	imageAlt?: string | undefined;
+	type?: 'website' | 'article' | 'profile';
+	jsonLd?: string | undefined;
+	noindex?: boolean;
 }
 
-const { title, description } = Astro.props;
+const props = Astro.props;
 ---
 
 <html lang="fr">
 	<head>
-		<MainHead title={title} description={description} />
+		<MainHead {...props} />
 	</head>
 	<body>
 		<div class="stack backgrounds">

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { ld, person, website, SITE } from '../lib/seo';
 
 import ContactCTA from '../components/ContactCTA.astro';
 
@@ -11,9 +12,9 @@ const experiences = [
 		text: "Des applications construites sur des LLM, qui reprennent des processus métier. On montre la tâche, l'outil en tire l'automatisation, un humain la valide. Personne n'écrit de prompt.",
 		tech: 'Python, FastAPI, LangGraph, LLM locaux, Flutter, PostgreSQL',
 		projects: [
-			{ href: '/work/ia-locale-comptabilite/', title: 'Automatisation comptable par IA locale' },
-			{ href: '/work/assistant-documentaire-ia/', title: 'Assistant documentaire IA' },
-			{ href: '/work/identite-et-acces/', title: 'Identité et coffre d\'accès' },
+			{ href: '/projets/automatisation-comptable-ia-locale/', title: 'Automatisation comptable par IA locale' },
+			{ href: '/projets/assistant-documentaire-ia/', title: 'Assistant documentaire IA' },
+			{ href: '/projets/authentification-et-coffre-acces/', title: 'Identité et coffre d\'accès' },
 		],
 	},
 	{
@@ -23,9 +24,9 @@ const experiences = [
 		text: "J'installais chez les clients les modules de Protocol intégrés à la gestion documentaire ELO, avec leurs workflows et leurs scripts. J'ai aussi écrit des modules Odoo pour le helpdesk et développé le site de l'entreprise.",
 		tech: 'ELO, ELO Automation Services, Odoo 18, Python, Next.js, WordPress',
 		projects: [
-			{ href: '/work/elo-gestion-documentaire/', title: 'Workflows ELO et Protopack' },
-			{ href: '/work/helpdesk-odoo/', title: 'Helpdesk sur mesure avec Odoo' },
-			{ href: '/work/site-protocol/', title: 'Site web de Protocol SA' },
+			{ href: '/projets/workflows-elo-protopack/', title: 'Workflows ELO et Protopack' },
+			{ href: '/projets/helpdesk-odoo-sur-mesure/', title: 'Helpdesk sur mesure avec Odoo' },
+			{ href: '/projets/site-protocol-nextjs-wordpress/', title: 'Site web de Protocol SA' },
 		],
 	},
 	{
@@ -34,7 +35,7 @@ const experiences = [
 		company: 'Iceroll Délice',
 		text: "Application web sur mesure pour un traiteur événementiel : devis, facturation, événements, clients et produits, avec référencement et campagnes publicitaires.",
 		tech: 'Symfony, API Platform, MariaDB, jQuery, Sass, Docker',
-		href: '/work/iceroll-delice/',
+		href: '/projets/site-iceroll-delice/',
 	},
 	{
 		period: 'Févr. – nov. 2023',
@@ -42,7 +43,7 @@ const experiences = [
 		company: 'AG!SSONS',
 		text: "Refonte de l'interface et développement front-end du site sous Laravel, pour remplacer un CMS devenu trop rigide.",
 		tech: 'Laravel, Tailwind CSS, Sass, Docker',
-		href: '/work/agissons/',
+		href: '/projets/site-agissons/',
 	},
 	{
 		period: 'Févr. 2019 – févr. 2023',
@@ -50,7 +51,7 @@ const experiences = [
 		company: 'ID Mobile SA',
 		text: "Design et intégration d'applications web, dont IDTicketing et son générateur de webshops. Formation d'un apprenti et encadrement de stagiaires.",
 		tech: 'Symfony, React, Redux, jQuery, GSAP, MySQL',
-		href: '/work/idticketing/',
+		href: '/projets/idticketing-webshops-sms/',
 	},
 	{
 		period: 'Mars – juin 2018',
@@ -83,7 +84,12 @@ const experiences = [
 ];
 ---
 
-<BaseLayout title="Qui suis-je ? | Jeremy Rigaldo" description="Parcours et compétences de Jeremy Rigaldo, designer UX/UI, graphiste diplômé, développeur web et R&D en IA : Symfony, React, applications LLM.">
+<BaseLayout
+	title="À propos de Jeremy Rigaldo | Parcours, compétences et formation"
+	description="Parcours et compétences de Jeremy Rigaldo, designer UX/UI, graphiste diplômé de l'ERACOM, développeur web et R&D en IA chez Protocol SA : Symfony, React, applications LLM."
+	type="profile"
+	jsonLd={ld(website, person, { '@type': 'ProfilePage', url: `${SITE}/a-propos/`, name: 'À propos de Jeremy Rigaldo', inLanguage: 'fr-CH', isPartOf: { '@id': website['@id'] }, mainEntity: { '@id': person['@id'] } })}
+>
 	<div class="stack gap-20">
 		<main class="wrapper about">
 			<header class="intro">
@@ -102,7 +108,7 @@ const experiences = [
 					</p>
 					<div class="links">
 						<a class="primary" href="mailto:rigaldo.jeremy@gmail.com">Me contacter</a>
-						<a href="/work/">Voir mes projets</a>
+						<a href="/projets/">Voir mes projets</a>
 					</div>
 				</div>
 				<figure class="visual">
@@ -150,9 +156,9 @@ const experiences = [
 			<section>
 				<h2 class="section-title">En ce moment</h2>
 				<div class="content">
-					<p>Chez Protocol SA, je construis un <strong>système qui automatise les processus métier</strong> des PME et qui tourne entièrement chez le client. On lui montre une tâche, il en tire un <a href="/work/ia-locale-comptabilite/">pipeline d'IA</a>, puis il attend qu'un humain dise oui avant d'agir.</p>
-					<p>Huit applications y travaillent ensemble. Il y a le moteur d'exécution et le designer de pipelines, deux outils qui capturent un processus, l'un à l'écran, l'autre à la voix, un <a href="/work/assistant-documentaire-ia/">assistant documentaire</a>, une GED en <strong>Django</strong>, enfin un <a href="/work/identite-et-acces/">service d'authentification et un coffre d'accès</a> qui gardent la porte. <strong>Python</strong>, <strong>FastAPI</strong>, <strong>Flutter</strong>, et des modèles d'IA qui ne quittent pas la maison.</p>
-					<p>À côté, je monte une <a href="/work/plateforme-multi-boutiques/">plateforme multi-boutiques</a>. Une API <strong>Symfony</strong> et <strong>API Platform</strong>, un back-office <strong>React</strong>, un site <strong>Astro</strong> et une application mobile <strong>React Native</strong>.</p>
+					<p>Chez Protocol SA, je construis un <strong>système qui automatise les processus métier</strong> des PME et qui tourne entièrement chez le client. On lui montre une tâche, il en tire un <a href="/projets/automatisation-comptable-ia-locale/">pipeline d'IA</a>, puis il attend qu'un humain dise oui avant d'agir.</p>
+					<p>Huit applications y travaillent ensemble. Il y a le moteur d'exécution et le designer de pipelines, deux outils qui capturent un processus, l'un à l'écran, l'autre à la voix, un <a href="/projets/assistant-documentaire-ia/">assistant documentaire</a>, une GED en <strong>Django</strong>, enfin un <a href="/projets/authentification-et-coffre-acces/">service d'authentification et un coffre d'accès</a> qui gardent la porte. <strong>Python</strong>, <strong>FastAPI</strong>, <strong>Flutter</strong>, et des modèles d'IA qui ne quittent pas la maison.</p>
+					<p>À côté, je monte une <a href="/projets/plateforme-e-commerce-multi-boutiques/">plateforme multi-boutiques</a>. Une API <strong>Symfony</strong> et <strong>API Platform</strong>, un back-office <strong>React</strong>, un site <strong>Astro</strong> et une application mobile <strong>React Native</strong>.</p>
 					<p>Une bonne part de ce code, c'est <strong>Claude Code</strong> qui l'écrit, et je le pilote tous les jours. La mise en ligne, je la fais moi-même, sur un VPS, avec <strong>Docker</strong>, <strong>Traefik</strong> et <strong>Dokploy</strong>.</p>
 				</div>
 			</section>
