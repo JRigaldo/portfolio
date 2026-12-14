@@ -189,9 +189,9 @@ declare module 'astro:content' {
   collection: "work";
   data: InferEntrySchema<"work">
 } & { render(): Render[".md"] };
-"automatisation-comptable-ia-locale.md": {
-	id: "automatisation-comptable-ia-locale.md";
-  slug: "automatisation-comptable-ia-locale";
+"automatisation-processus-ia-locale.md": {
+	id: "automatisation-processus-ia-locale.md";
+  slug: "automatisation-processus-ia-locale";
   body: string;
   collection: "work";
   data: InferEntrySchema<"work">

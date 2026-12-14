@@ -18,7 +18,7 @@ import Skills from '../components/Skills.astro';
 // Projects featured for their technical work
 const work = await getCollection('work');
 
-const projects = ['plateforme-e-commerce-multi-boutiques', 'automatisation-comptable-ia-locale', 'assistant-documentaire-ia', 'helpdesk-odoo-sur-mesure'].flatMap(
+const projects = ['plateforme-e-commerce-multi-boutiques', 'automatisation-processus-ia-locale', 'assistant-documentaire-ia', 'helpdesk-odoo-sur-mesure'].flatMap(
 	(slug) => work.filter((project) => project.slug === slug)
 );
 
